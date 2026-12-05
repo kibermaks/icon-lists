@@ -1,0 +1,4544 @@
+{
+  "countOfIcons": 1512,
+  "countOfCategories": 0,
+  "countOfTags": 0,
+  "categories": [],
+  "icons": [
+    {
+      "n": "behance-logo"
+    },
+    {
+      "n": "list-magnifying-glass"
+    },
+    {
+      "n": "blueprint"
+    },
+    {
+      "n": "magnifying-glass"
+    },
+    {
+      "n": "user-focus"
+    },
+    {
+      "n": "info"
+    },
+    {
+      "n": "file-magnifying-glass"
+    },
+    {
+      "n": "framer-logo"
+    },
+    {
+      "n": "figma-logo"
+    },
+    {
+      "n": "sketch-logo"
+    },
+    {
+      "n": "eyes"
+    },
+    {
+      "n": "user-check"
+    },
+    {
+      "n": "user-circle-check"
+    },
+    {
+      "n": "tabs"
+    },
+    {
+      "n": "cursor-text"
+    },
+    {
+      "n": "users-three"
+    },
+    {
+      "n": "users-four"
+    },
+    {
+      "n": "align-bottom"
+    },
+    {
+      "n": "align-bottom-simple"
+    },
+    {
+      "n": "align-left-simple"
+    },
+    {
+      "n": "align-right-simple"
+    },
+    {
+      "n": "align-top"
+    },
+    {
+      "n": "align-top-simple"
+    },
+    {
+      "n": "align-left"
+    },
+    {
+      "n": "align-right"
+    },
+    {
+      "n": "angular-logo"
+    },
+    {
+      "n": "smiley-blank"
+    },
+    {
+      "n": "sidebar-simple"
+    },
+    {
+      "n": "folder-simple-user"
+    },
+    {
+      "n": "folder-user"
+    },
+    {
+      "n": "user"
+    },
+    {
+      "n": "smiley-wink"
+    },
+    {
+      "n": "user-circle"
+    },
+    {
+      "n": "user-rectangle"
+    },
+    {
+      "n": "user-square"
+    },
+    {
+      "n": "selection-plus"
+    },
+    {
+      "n": "user-circle-plus"
+    },
+    {
+      "n": "user-plus"
+    },
+    {
+      "n": "at"
+    },
+    {
+      "n": "user-circle-gear"
+    },
+    {
+      "n": "user-gear"
+    },
+    {
+      "n": "pi"
+    },
+    {
+      "n": "person-simple-circle"
+    },
+    {
+      "n": "selection"
+    },
+    {
+      "n": "thumbs-up"
+    },
+    {
+      "n": "seal-check"
+    },
+    {
+      "n": "trash"
+    },
+    {
+      "n": "question-mark"
+    },
+    {
+      "n": "seal"
+    },
+    {
+      "n": "square-logo"
+    },
+    {
+      "n": "stripe-logo"
+    },
+    {
+      "n": "lifebuoy"
+    },
+    {
+      "n": "layout"
+    },
+    {
+      "n": "sidebar"
+    },
+    {
+      "n": "user-circle-minus"
+    },
+    {
+      "n": "user-minus"
+    },
+    {
+      "n": "question"
+    },
+    {
+      "n": "stack-minus"
+    },
+    {
+      "n": "pencil-simple-slash"
+    },
+    {
+      "n": "pencil-slash"
+    },
+    {
+      "n": "magnifying-glass-plus"
+    },
+    {
+      "n": "flashlight"
+    },
+    {
+      "n": "backspace"
+    },
+    {
+      "n": "file-minus"
+    },
+    {
+      "n": "file-plus"
+    },
+    {
+      "n": "magnifying-glass-minus"
+    },
+    {
+      "n": "folder-minus"
+    },
+    {
+      "n": "folder-simple-minus"
+    },
+    {
+      "n": "users"
+    },
+    {
+      "n": "microsoft-outlook-logo"
+    },
+    {
+      "n": "folder-plus"
+    },
+    {
+      "n": "folder-simple-plus"
+    },
+    {
+      "n": "highlighter-circle"
+    },
+    {
+      "n": "marker-circle"
+    },
+    {
+      "n": "binoculars"
+    },
+    {
+      "n": "stop"
+    },
+    {
+      "n": "file"
+    },
+    {
+      "n": "pause"
+    },
+    {
+      "n": "pause-circle"
+    },
+    {
+      "n": "play-pause"
+    },
+    {
+      "n": "x"
+    },
+    {
+      "n": "trash-simple"
+    },
+    {
+      "n": "floppy-disk-back"
+    },
+    {
+      "n": "pencil"
+    },
+    {
+      "n": "pencil-circle"
+    },
+    {
+      "n": "pencil-line"
+    },
+    {
+      "n": "pencil-simple"
+    },
+    {
+      "n": "pencil-simple-line"
+    },
+    {
+      "n": "floppy-disk"
+    },
+    {
+      "n": "eraser"
+    },
+    {
+      "n": "highlighter"
+    },
+    {
+      "n": "pen"
+    },
+    {
+      "n": "pen-nib"
+    },
+    {
+      "n": "pen-nib-straight"
+    },
+    {
+      "n": "paperclip-horizontal"
+    },
+    {
+      "n": "file-arrow-up"
+    },
+    {
+      "n": "file-arrow-down"
+    },
+    {
+      "n": "identification-card"
+    },
+    {
+      "n": "gear"
+    },
+    {
+      "n": "article"
+    },
+    {
+      "n": "gear-six"
+    },
+    {
+      "n": "file-text"
+    },
+    {
+      "n": "identification-badge"
+    },
+    {
+      "n": "article-ny-times"
+    },
+    {
+      "n": "door"
+    },
+    {
+      "n": "article-medium"
+    },
+    {
+      "n": "television-simple"
+    },
+    {
+      "n": "prohibit-inset"
+    },
+    {
+      "n": "prohibit"
+    },
+    {
+      "n": "browsers"
+    },
+    {
+      "n": "browser"
+    },
+    {
+      "n": "cards-three"
+    },
+    {
+      "n": "cards"
+    },
+    {
+      "n": "door-open"
+    },
+    {
+      "n": "toggle-right"
+    },
+    {
+      "n": "sliders-horizontal"
+    },
+    {
+      "n": "align-center-horizontal"
+    },
+    {
+      "n": "align-center-horizontal-simple"
+    },
+    {
+      "n": "align-center-vertical"
+    },
+    {
+      "n": "align-center-vertical-simple"
+    },
+    {
+      "n": "folder"
+    },
+    {
+      "n": "recycle"
+    },
+    {
+      "n": "smiley-meh"
+    },
+    {
+      "n": "folder-lock"
+    },
+    {
+      "n": "folder-simple-lock"
+    },
+    {
+      "n": "user-switch"
+    },
+    {
+      "n": "cell-signal-slash"
+    },
+    {
+      "n": "cell-signal-full"
+    },
+    {
+      "n": "cell-signal-high"
+    },
+    {
+      "n": "cell-signal-low"
+    },
+    {
+      "n": "cell-signal-medium"
+    },
+    {
+      "n": "cell-signal-none"
+    },
+    {
+      "n": "cell-signal-x"
+    },
+    {
+      "n": "lasso"
+    },
+    {
+      "n": "user-circle-dashed"
+    },
+    {
+      "n": "file-lock"
+    },
+    {
+      "n": "exam"
+    },
+    {
+      "n": "gps-slash"
+    },
+    {
+      "n": "sigma"
+    },
+    {
+      "n": "stack-plus"
+    },
+    {
+      "n": "text-outdent"
+    },
+    {
+      "n": "exclamation-mark"
+    },
+    {
+      "n": "person-simple-run"
+    },
+    {
+      "n": "lego-smiley"
+    },
+    {
+      "n": "basket"
+    },
+    {
+      "n": "google-chrome-logo"
+    },
+    {
+      "n": "compass"
+    },
+    {
+      "n": "shopping-cart"
+    },
+    {
+      "n": "compass-rose"
+    },
+    {
+      "n": "calendar-minus"
+    },
+    {
+      "n": "calendar-slash"
+    },
+    {
+      "n": "hash"
+    },
+    {
+      "n": "hash-straight"
+    },
+    {
+      "n": "shapes"
+    },
+    {
+      "n": "gps"
+    },
+    {
+      "n": "currency-circle-dollar"
+    },
+    {
+      "n": "currency-dollar"
+    },
+    {
+      "n": "currency-dollar-simple"
+    },
+    {
+      "n": "currency-gbp"
+    },
+    {
+      "n": "currency-inr"
+    },
+    {
+      "n": "currency-krw"
+    },
+    {
+      "n": "currency-kzt"
+    },
+    {
+      "n": "currency-ngn"
+    },
+    {
+      "n": "currency-rub"
+    },
+    {
+      "n": "money"
+    },
+    {
+      "n": "money-wavy"
+    },
+    {
+      "n": "google-logo"
+    },
+    {
+      "n": "ny-times-logo"
+    },
+    {
+      "n": "smiley-x-eyes"
+    },
+    {
+      "n": "shipping-container"
+    },
+    {
+      "n": "copyright"
+    },
+    {
+      "n": "monitor-arrow-up"
+    },
+    {
+      "n": "gps-fix"
+    },
+    {
+      "n": "lighthouse"
+    },
+    {
+      "n": "package"
+    },
+    {
+      "n": "corners-in"
+    },
+    {
+      "n": "disco-ball"
+    },
+    {
+      "n": "copyleft"
+    },
+    {
+      "n": "eye-slash"
+    },
+    {
+      "n": "eye-closed"
+    },
+    {
+      "n": "amazon-logo"
+    },
+    {
+      "n": "medium-logo"
+    },
+    {
+      "n": "eye"
+    },
+    {
+      "n": "dev-to-logo"
+    },
+    {
+      "n": "newspaper"
+    },
+    {
+      "n": "shield-check"
+    },
+    {
+      "n": "shield-checkered"
+    },
+    {
+      "n": "shield-chevron"
+    },
+    {
+      "n": "shield-plus"
+    },
+    {
+      "n": "shield-star"
+    },
+    {
+      "n": "traffic-signal"
+    },
+    {
+      "n": "mouse-left-click"
+    },
+    {
+      "n": "mouse-middle-click"
+    },
+    {
+      "n": "mouse-right-click"
+    },
+    {
+      "n": "mouse-scroll"
+    },
+    {
+      "n": "mouse-simple"
+    },
+    {
+      "n": "newspaper-clipping"
+    },
+    {
+      "n": "arrows-horizontal"
+    },
+    {
+      "n": "keyhole"
+    },
+    {
+      "n": "circle"
+    },
+    {
+      "n": "password"
+    },
+    {
+      "n": "fingerprint"
+    },
+    {
+      "n": "lock"
+    },
+    {
+      "n": "lock-key"
+    },
+    {
+      "n": "lock-laminated"
+    },
+    {
+      "n": "lock-simple"
+    },
+    {
+      "n": "quotes"
+    },
+    {
+      "n": "hand-eye"
+    },
+    {
+      "n": "hands-clapping"
+    },
+    {
+      "n": "fingerprint-simple"
+    },
+    {
+      "n": "folders"
+    },
+    {
+      "n": "numpad"
+    },
+    {
+      "n": "tidal-logo"
+    },
+    {
+      "n": "receipt-x"
+    },
+    {
+      "n": "google-play-logo"
+    },
+    {
+      "n": "calendar-heart"
+    },
+    {
+      "n": "calendar-star"
+    },
+    {
+      "n": "planet"
+    },
+    {
+      "n": "android-logo"
+    },
+    {
+      "n": "mailbox"
+    },
+    {
+      "n": "paperclip"
+    },
+    {
+      "n": "folder-simple"
+    },
+    {
+      "n": "phone"
+    },
+    {
+      "n": "sign-out"
+    },
+    {
+      "n": "hand-coins"
+    },
+    {
+      "n": "file-audio"
+    },
+    {
+      "n": "currency-eur"
+    },
+    {
+      "n": "calendar-plus"
+    },
+    {
+      "n": "parallelogram"
+    },
+    {
+      "n": "headset"
+    },
+    {
+      "n": "traffic-cone"
+    },
+    {
+      "n": "currency-btc"
+    },
+    {
+      "n": "currency-eth"
+    },
+    {
+      "n": "cookie"
+    },
+    {
+      "n": "globe"
+    },
+    {
+      "n": "stack-simple"
+    },
+    {
+      "n": "monitor"
+    },
+    {
+      "n": "globe-simple-x"
+    },
+    {
+      "n": "globe-x"
+    },
+    {
+      "n": "stack"
+    },
+    {
+      "n": "key"
+    },
+    {
+      "n": "diamonds-four"
+    },
+    {
+      "n": "faders"
+    },
+    {
+      "n": "sliders"
+    },
+    {
+      "n": "notebook"
+    },
+    {
+      "n": "notepad"
+    },
+    {
+      "n": "faders-horizontal"
+    },
+    {
+      "n": "storefront"
+    },
+    {
+      "n": "phone-plus"
+    },
+    {
+      "n": "television"
+    },
+    {
+      "n": "export"
+    },
+    {
+      "n": "share"
+    },
+    {
+      "n": "globe-stand"
+    },
+    {
+      "n": "file-csv"
+    },
+    {
+      "n": "envelope-simple"
+    },
+    {
+      "n": "heart"
+    },
+    {
+      "n": "globe-simple"
+    },
+    {
+      "n": "hand-palm"
+    },
+    {
+      "n": "envelope"
+    },
+    {
+      "n": "file-md"
+    },
+    {
+      "n": "globe-hemisphere-east"
+    },
+    {
+      "n": "plus"
+    },
+    {
+      "n": "triangle"
+    },
+    {
+      "n": "smiley-melting"
+    },
+    {
+      "n": "calendar-dot"
+    },
+    {
+      "n": "microscope"
+    },
+    {
+      "n": "vault"
+    },
+    {
+      "n": "dribbble-logo"
+    },
+    {
+      "n": "phone-call"
+    },
+    {
+      "n": "ear"
+    },
+    {
+      "n": "user-list"
+    },
+    {
+      "n": "signpost"
+    },
+    {
+      "n": "phone-slash"
+    },
+    {
+      "n": "chart-donut"
+    },
+    {
+      "n": "chart-pie"
+    },
+    {
+      "n": "chart-pie-slice"
+    },
+    {
+      "n": "chart-polar"
+    },
+    {
+      "n": "cardholder"
+    },
+    {
+      "n": "wallet"
+    },
+    {
+      "n": "martini"
+    },
+    {
+      "n": "play"
+    },
+    {
+      "n": "wrench"
+    },
+    {
+      "n": "barricade"
+    },
+    {
+      "n": "navigation-arrow"
+    },
+    {
+      "n": "ear-slash"
+    },
+    {
+      "n": "smiley-sticker"
+    },
+    {
+      "n": "calendar"
+    },
+    {
+      "n": "calendar-blank"
+    },
+    {
+      "n": "monitor-play"
+    },
+    {
+      "n": "microphone-stage"
+    },
+    {
+      "n": "phone-pause"
+    },
+    {
+      "n": "hard-hat"
+    },
+    {
+      "n": "phone-incoming"
+    },
+    {
+      "n": "phone-outgoing"
+    },
+    {
+      "n": "folder-open"
+    },
+    {
+      "n": "phone-x"
+    },
+    {
+      "n": "phone-list"
+    },
+    {
+      "n": "phone-transfer"
+    },
+    {
+      "n": "phone-disconnect"
+    },
+    {
+      "n": "cloud-arrow-up"
+    },
+    {
+      "n": "calendar-x"
+    },
+    {
+      "n": "fire-truck"
+    },
+    {
+      "n": "bounding-box"
+    },
+    {
+      "n": "first-aid-kit"
+    },
+    {
+      "n": "fire-extinguisher"
+    },
+    {
+      "n": "user-sound"
+    },
+    {
+      "n": "first-aid"
+    },
+    {
+      "n": "calendar-dots"
+    },
+    {
+      "n": "stamp"
+    },
+    {
+      "n": "heart-straight"
+    },
+    {
+      "n": "caret-up"
+    },
+    {
+      "n": "arrows-vertical"
+    },
+    {
+      "n": "caret-circle-double-down"
+    },
+    {
+      "n": "caret-circle-double-left"
+    },
+    {
+      "n": "caret-circle-double-right"
+    },
+    {
+      "n": "caret-circle-double-up"
+    },
+    {
+      "n": "caret-circle-down"
+    },
+    {
+      "n": "caret-circle-left"
+    },
+    {
+      "n": "caret-circle-right"
+    },
+    {
+      "n": "caret-circle-up"
+    },
+    {
+      "n": "caret-circle-up-down"
+    },
+    {
+      "n": "caret-double-down"
+    },
+    {
+      "n": "caret-double-left"
+    },
+    {
+      "n": "caret-double-right"
+    },
+    {
+      "n": "caret-double-up"
+    },
+    {
+      "n": "caret-down"
+    },
+    {
+      "n": "caret-line-down"
+    },
+    {
+      "n": "caret-line-left"
+    },
+    {
+      "n": "caret-line-right"
+    },
+    {
+      "n": "caret-line-up"
+    },
+    {
+      "n": "caret-right"
+    },
+    {
+      "n": "caret-up-down"
+    },
+    {
+      "n": "caret-left"
+    },
+    {
+      "n": "bicycle"
+    },
+    {
+      "n": "heart-half"
+    },
+    {
+      "n": "clock-counter-clockwise"
+    },
+    {
+      "n": "circles-three-plus"
+    },
+    {
+      "n": "bell"
+    },
+    {
+      "n": "bell-simple"
+    },
+    {
+      "n": "bell-simple-ringing"
+    },
+    {
+      "n": "rectangle"
+    },
+    {
+      "n": "square"
+    },
+    {
+      "n": "globe-hemisphere-west"
+    },
+    {
+      "n": "bell-ringing"
+    },
+    {
+      "n": "tip-jar"
+    },
+    {
+      "n": "play-circle"
+    },
+    {
+      "n": "envelope-open"
+    },
+    {
+      "n": "envelope-simple-open"
+    },
+    {
+      "n": "traffic-sign"
+    },
+    {
+      "n": "hand-heart"
+    },
+    {
+      "n": "shield"
+    },
+    {
+      "n": "copy"
+    },
+    {
+      "n": "anchor"
+    },
+    {
+      "n": "anchor-simple"
+    },
+    {
+      "n": "smiley-sad"
+    },
+    {
+      "n": "speaker-high"
+    },
+    {
+      "n": "speaker-low"
+    },
+    {
+      "n": "speaker-simple-high"
+    },
+    {
+      "n": "speaker-simple-low"
+    },
+    {
+      "n": "square-half"
+    },
+    {
+      "n": "square-half-bottom"
+    },
+    {
+      "n": "dots-three"
+    },
+    {
+      "n": "dots-three-circle"
+    },
+    {
+      "n": "dots-three-circle-vertical"
+    },
+    {
+      "n": "dots-three-outline"
+    },
+    {
+      "n": "dots-three-outline-vertical"
+    },
+    {
+      "n": "dots-three-vertical"
+    },
+    {
+      "n": "seatbelt"
+    },
+    {
+      "n": "truck"
+    },
+    {
+      "n": "diamond"
+    },
+    {
+      "n": "building"
+    },
+    {
+      "n": "hand-fist"
+    },
+    {
+      "n": "corners-out"
+    },
+    {
+      "n": "person"
+    },
+    {
+      "n": "toggle-left"
+    },
+    {
+      "n": "video-conference"
+    },
+    {
+      "n": "smiley-angry"
+    },
+    {
+      "n": "gear-fine"
+    },
+    {
+      "n": "cell-tower"
+    },
+    {
+      "n": "circles-three"
+    },
+    {
+      "n": "sparkle"
+    },
+    {
+      "n": "yin-yang"
+    },
+    {
+      "n": "person-simple"
+    },
+    {
+      "n": "person-simple-walk"
+    },
+    {
+      "n": "share-fat"
+    },
+    {
+      "n": "share-network"
+    },
+    {
+      "n": "key-return"
+    },
+    {
+      "n": "hockey"
+    },
+    {
+      "n": "clipboard"
+    },
+    {
+      "n": "dot-outline"
+    },
+    {
+      "n": "warning"
+    },
+    {
+      "n": "star"
+    },
+    {
+      "n": "cloud-arrow-down"
+    },
+    {
+      "n": "bell-simple-z"
+    },
+    {
+      "n": "bell-z"
+    },
+    {
+      "n": "dot"
+    },
+    {
+      "n": "piano-keys"
+    },
+    {
+      "n": "radio-button"
+    },
+    {
+      "n": "security-camera"
+    },
+    {
+      "n": "speaker-simple-slash"
+    },
+    {
+      "n": "speaker-slash"
+    },
+    {
+      "n": "seal-question"
+    },
+    {
+      "n": "text-strikethrough"
+    },
+    {
+      "n": "speaker-none"
+    },
+    {
+      "n": "speaker-simple-none"
+    },
+    {
+      "n": "seal-percent"
+    },
+    {
+      "n": "bell-simple-slash"
+    },
+    {
+      "n": "bell-slash"
+    },
+    {
+      "n": "shuffle-angular"
+    },
+    {
+      "n": "shuffle-simple"
+    },
+    {
+      "n": "speaker-simple-x"
+    },
+    {
+      "n": "speaker-x"
+    },
+    {
+      "n": "panorama"
+    },
+    {
+      "n": "text-indent"
+    },
+    {
+      "n": "video"
+    },
+    {
+      "n": "suitcase-rolling"
+    },
+    {
+      "n": "circle-half"
+    },
+    {
+      "n": "circle-half-tilt"
+    },
+    {
+      "n": "network"
+    },
+    {
+      "n": "box-arrow-up"
+    },
+    {
+      "n": "dots-nine"
+    },
+    {
+      "n": "arrow-bend-up-left"
+    },
+    {
+      "n": "triangle-dashed"
+    },
+    {
+      "n": "cross"
+    },
+    {
+      "n": "seal-warning"
+    },
+    {
+      "n": "coin-vertical"
+    },
+    {
+      "n": "currency-jpy"
+    },
+    {
+      "n": "air-traffic-control"
+    },
+    {
+      "n": "scan"
+    },
+    {
+      "n": "barcode"
+    },
+    {
+      "n": "nut"
+    },
+    {
+      "n": "repeat-once"
+    },
+    {
+      "n": "qr-code"
+    },
+    {
+      "n": "star-and-crescent"
+    },
+    {
+      "n": "alarm"
+    },
+    {
+      "n": "clock"
+    },
+    {
+      "n": "clock-afternoon"
+    },
+    {
+      "n": "clock-countdown"
+    },
+    {
+      "n": "clock-clockwise"
+    },
+    {
+      "n": "folder-simple-star"
+    },
+    {
+      "n": "folder-star"
+    },
+    {
+      "n": "currency-cny"
+    },
+    {
+      "n": "headphones"
+    },
+    {
+      "n": "lastfm-logo"
+    },
+    {
+      "n": "soundcloud-logo"
+    },
+    {
+      "n": "wifi-high"
+    },
+    {
+      "n": "wifi-low"
+    },
+    {
+      "n": "wifi-medium"
+    },
+    {
+      "n": "wifi-none"
+    },
+    {
+      "n": "wifi-slash"
+    },
+    {
+      "n": "link"
+    },
+    {
+      "n": "circle-dashed"
+    },
+    {
+      "n": "wave-sawtooth"
+    },
+    {
+      "n": "wave-sine"
+    },
+    {
+      "n": "wave-square"
+    },
+    {
+      "n": "wave-triangle"
+    },
+    {
+      "n": "suitcase-simple"
+    },
+    {
+      "n": "mouse"
+    },
+    {
+      "n": "star-of-david"
+    },
+    {
+      "n": "clipboard-text"
+    },
+    {
+      "n": "cube-transparent"
+    },
+    {
+      "n": "coins"
+    },
+    {
+      "n": "shopping-bag"
+    },
+    {
+      "n": "map-trifold"
+    },
+    {
+      "n": "arrows-in-line-horizontal"
+    },
+    {
+      "n": "arrows-in-line-vertical"
+    },
+    {
+      "n": "coin"
+    },
+    {
+      "n": "shovel"
+    },
+    {
+      "n": "circles-four"
+    },
+    {
+      "n": "heart-break"
+    },
+    {
+      "n": "heart-straight-break"
+    },
+    {
+      "n": "bridge"
+    },
+    {
+      "n": "siren"
+    },
+    {
+      "n": "wifi-x"
+    },
+    {
+      "n": "copy-simple"
+    },
+    {
+      "n": "hand-peace"
+    },
+    {
+      "n": "pentagram"
+    },
+    {
+      "n": "textbox"
+    },
+    {
+      "n": "receipt"
+    },
+    {
+      "n": "check"
+    },
+    {
+      "n": "waveform-slash"
+    },
+    {
+      "n": "rectangle-dashed"
+    },
+    {
+      "n": "guitar"
+    },
+    {
+      "n": "cake"
+    },
+    {
+      "n": "flag-pennant"
+    },
+    {
+      "n": "cube"
+    },
+    {
+      "n": "speaker-hifi"
+    },
+    {
+      "n": "standard-definition"
+    },
+    {
+      "n": "bag"
+    },
+    {
+      "n": "clock-user"
+    },
+    {
+      "n": "high-definition"
+    },
+    {
+      "n": "dots-six"
+    },
+    {
+      "n": "dots-six-vertical"
+    },
+    {
+      "n": "hammer"
+    },
+    {
+      "n": "check-fat"
+    },
+    {
+      "n": "checks"
+    },
+    {
+      "n": "four-k"
+    },
+    {
+      "n": "bag-simple"
+    },
+    {
+      "n": "briefcase"
+    },
+    {
+      "n": "briefcase-metal"
+    },
+    {
+      "n": "suitcase"
+    },
+    {
+      "n": "shopping-bag-open"
+    },
+    {
+      "n": "text-columns"
+    },
+    {
+      "n": "ranking"
+    },
+    {
+      "n": "hourglass-high"
+    },
+    {
+      "n": "hourglass-low"
+    },
+    {
+      "n": "hourglass-medium"
+    },
+    {
+      "n": "hourglass-simple"
+    },
+    {
+      "n": "hourglass-simple-high"
+    },
+    {
+      "n": "hourglass-simple-low"
+    },
+    {
+      "n": "hourglass-simple-medium"
+    },
+    {
+      "n": "camera-plus"
+    },
+    {
+      "n": "hourglass"
+    },
+    {
+      "n": "bezier-curve"
+    },
+    {
+      "n": "line-segments"
+    },
+    {
+      "n": "line-segment"
+    },
+    {
+      "n": "columns-plus-right"
+    },
+    {
+      "n": "columns-plus-left"
+    },
+    {
+      "n": "rows-plus-bottom"
+    },
+    {
+      "n": "rows-plus-top"
+    },
+    {
+      "n": "square-split-horizontal"
+    },
+    {
+      "n": "file-dashed"
+    },
+    {
+      "n": "arrow-bend-up-right"
+    },
+    {
+      "n": "radioactive"
+    },
+    {
+      "n": "notification"
+    },
+    {
+      "n": "invoice"
+    },
+    {
+      "n": "columns"
+    },
+    {
+      "n": "crop"
+    },
+    {
+      "n": "trend-up"
+    },
+    {
+      "n": "pipe-wrench"
+    },
+    {
+      "n": "funnel"
+    },
+    {
+      "n": "octagon"
+    },
+    {
+      "n": "hand-swipe-left"
+    },
+    {
+      "n": "hand-swipe-right"
+    },
+    {
+      "n": "hand-tap"
+    },
+    {
+      "n": "square-split-vertical"
+    },
+    {
+      "n": "polygon"
+    },
+    {
+      "n": "battery-full"
+    },
+    {
+      "n": "shrimp"
+    },
+    {
+      "n": "peace"
+    },
+    {
+      "n": "screwdriver"
+    },
+    {
+      "n": "smiley"
+    },
+    {
+      "n": "repeat"
+    },
+    {
+      "n": "lightbulb"
+    },
+    {
+      "n": "hexagon"
+    },
+    {
+      "n": "graduation-cap"
+    },
+    {
+      "n": "pentagon"
+    },
+    {
+      "n": "book-open-user"
+    },
+    {
+      "n": "house"
+    },
+    {
+      "n": "garage"
+    },
+    {
+      "n": "piggy-bank"
+    },
+    {
+      "n": "calendar-check"
+    },
+    {
+      "n": "books"
+    },
+    {
+      "n": "rows"
+    },
+    {
+      "n": "toolbox"
+    },
+    {
+      "n": "pencil-ruler"
+    },
+    {
+      "n": "files"
+    },
+    {
+      "n": "hand-arrow-down"
+    },
+    {
+      "n": "google-podcasts-logo"
+    },
+    {
+      "n": "handbag-simple"
+    },
+    {
+      "n": "tote"
+    },
+    {
+      "n": "tote-simple"
+    },
+    {
+      "n": "lightbulb-filament"
+    },
+    {
+      "n": "road-horizon"
+    },
+    {
+      "n": "network-slash"
+    },
+    {
+      "n": "microsoft-word-logo"
+    },
+    {
+      "n": "network-x"
+    },
+    {
+      "n": "champagne"
+    },
+    {
+      "n": "axe"
+    },
+    {
+      "n": "arrow-square-out"
+    },
+    {
+      "n": "note-blank"
+    },
+    {
+      "n": "note-pencil"
+    },
+    {
+      "n": "hand-withdraw"
+    },
+    {
+      "n": "vector-two"
+    },
+    {
+      "n": "cloud-slash"
+    },
+    {
+      "n": "seat"
+    },
+    {
+      "n": "power"
+    },
+    {
+      "n": "cassette-tape"
+    },
+    {
+      "n": "vinyl-record"
+    },
+    {
+      "n": "microphone"
+    },
+    {
+      "n": "funnel-simple"
+    },
+    {
+      "n": "funnel-simple-x"
+    },
+    {
+      "n": "funnel-x"
+    },
+    {
+      "n": "hand-deposit"
+    },
+    {
+      "n": "text-align-left"
+    },
+    {
+      "n": "text-align-right"
+    },
+    {
+      "n": "music-notes-minus"
+    },
+    {
+      "n": "vector-three"
+    },
+    {
+      "n": "hand-arrow-up"
+    },
+    {
+      "n": "cheers"
+    },
+    {
+      "n": "dropbox-logo"
+    },
+    {
+      "n": "google-drive-logo"
+    },
+    {
+      "n": "wall"
+    },
+    {
+      "n": "microphone-slash"
+    },
+    {
+      "n": "handshake"
+    },
+    {
+      "n": "log"
+    },
+    {
+      "n": "resize"
+    },
+    {
+      "n": "instagram-logo"
+    },
+    {
+      "n": "check-square"
+    },
+    {
+      "n": "check-square-offset"
+    },
+    {
+      "n": "stethoscope"
+    },
+    {
+      "n": "rss-simple"
+    },
+    {
+      "n": "text-align-center"
+    },
+    {
+      "n": "film-strip"
+    },
+    {
+      "n": "frame-corners"
+    },
+    {
+      "n": "arrow-right"
+    },
+    {
+      "n": "warning-diamond"
+    },
+    {
+      "n": "building-office"
+    },
+    {
+      "n": "buildings"
+    },
+    {
+      "n": "plus-circle"
+    },
+    {
+      "n": "knife"
+    },
+    {
+      "n": "student"
+    },
+    {
+      "n": "ambulance"
+    },
+    {
+      "n": "arrow-circle-right"
+    },
+    {
+      "n": "sailboat"
+    },
+    {
+      "n": "trolley-suitcase"
+    },
+    {
+      "n": "arrow-left"
+    },
+    {
+      "n": "warning-circle"
+    },
+    {
+      "n": "arrow-circle-up"
+    },
+    {
+      "n": "arrow-line-down"
+    },
+    {
+      "n": "arrow-circle-down"
+    },
+    {
+      "n": "arrow-circle-left"
+    },
+    {
+      "n": "sim-card"
+    },
+    {
+      "n": "arrow-down"
+    },
+    {
+      "n": "tray"
+    },
+    {
+      "n": "stack-overflow-logo"
+    },
+    {
+      "n": "battery-warning"
+    },
+    {
+      "n": "battery-warning-vertical"
+    },
+    {
+      "n": "video-camera-slash"
+    },
+    {
+      "n": "arrow-up"
+    },
+    {
+      "n": "arrow-arc-left"
+    },
+    {
+      "n": "arrow-arc-right"
+    },
+    {
+      "n": "arrow-bend-double-up-left"
+    },
+    {
+      "n": "arrow-bend-double-up-right"
+    },
+    {
+      "n": "arrow-bend-down-left"
+    },
+    {
+      "n": "arrow-bend-down-right"
+    },
+    {
+      "n": "arrow-bend-left-down"
+    },
+    {
+      "n": "arrow-bend-left-up"
+    },
+    {
+      "n": "arrow-bend-right-down"
+    },
+    {
+      "n": "arrow-bend-right-up"
+    },
+    {
+      "n": "arrow-circle-down-left"
+    },
+    {
+      "n": "arrow-circle-down-right"
+    },
+    {
+      "n": "arrow-circle-up-left"
+    },
+    {
+      "n": "arrow-circle-up-right"
+    },
+    {
+      "n": "arrow-down-left"
+    },
+    {
+      "n": "arrow-down-right"
+    },
+    {
+      "n": "arrow-elbow-down-left"
+    },
+    {
+      "n": "arrow-elbow-down-right"
+    },
+    {
+      "n": "arrow-elbow-left"
+    },
+    {
+      "n": "arrow-elbow-left-down"
+    },
+    {
+      "n": "arrow-elbow-left-up"
+    },
+    {
+      "n": "arrow-elbow-right"
+    },
+    {
+      "n": "arrow-elbow-right-down"
+    },
+    {
+      "n": "arrow-elbow-right-up"
+    },
+    {
+      "n": "arrow-elbow-up-left"
+    },
+    {
+      "n": "arrow-elbow-up-right"
+    },
+    {
+      "n": "arrow-line-down-left"
+    },
+    {
+      "n": "arrow-line-down-right"
+    },
+    {
+      "n": "arrow-line-left"
+    },
+    {
+      "n": "arrow-line-right"
+    },
+    {
+      "n": "arrow-line-up-left"
+    },
+    {
+      "n": "arrow-line-up-right"
+    },
+    {
+      "n": "arrow-square-down"
+    },
+    {
+      "n": "arrow-square-down-left"
+    },
+    {
+      "n": "arrow-square-down-right"
+    },
+    {
+      "n": "arrow-square-left"
+    },
+    {
+      "n": "arrow-square-right"
+    },
+    {
+      "n": "arrow-square-up"
+    },
+    {
+      "n": "arrow-square-up-left"
+    },
+    {
+      "n": "arrow-square-up-right"
+    },
+    {
+      "n": "arrow-up-left"
+    },
+    {
+      "n": "arrow-up-right"
+    },
+    {
+      "n": "arrows-down-up"
+    },
+    {
+      "n": "arrows-left-right"
+    },
+    {
+      "n": "check-circle"
+    },
+    {
+      "n": "paypal-logo"
+    },
+    {
+      "n": "pix-logo"
+    },
+    {
+      "n": "trend-down"
+    },
+    {
+      "n": "hand"
+    },
+    {
+      "n": "lockers"
+    },
+    {
+      "n": "text-align-justify"
+    },
+    {
+      "n": "egg-crack"
+    },
+    {
+      "n": "flag-banner"
+    },
+    {
+      "n": "flag-banner-fold"
+    },
+    {
+      "n": "backpack"
+    },
+    {
+      "n": "shopping-cart-simple"
+    },
+    {
+      "n": "sign-in"
+    },
+    {
+      "n": "angle"
+    },
+    {
+      "n": "truck-trailer"
+    },
+    {
+      "n": "arrow-square-in"
+    },
+    {
+      "n": "onigiri"
+    },
+    {
+      "n": "egg"
+    },
+    {
+      "n": "arrows-merge"
+    },
+    {
+      "n": "parachute"
+    },
+    {
+      "n": "arrow-fat-down"
+    },
+    {
+      "n": "arrow-fat-left"
+    },
+    {
+      "n": "arrow-fat-line-down"
+    },
+    {
+      "n": "arrow-fat-line-left"
+    },
+    {
+      "n": "arrow-fat-line-right"
+    },
+    {
+      "n": "arrow-fat-lines-down"
+    },
+    {
+      "n": "arrow-fat-lines-left"
+    },
+    {
+      "n": "arrow-fat-lines-right"
+    },
+    {
+      "n": "arrow-fat-lines-up"
+    },
+    {
+      "n": "arrow-fat-right"
+    },
+    {
+      "n": "arrow-fat-line-up"
+    },
+    {
+      "n": "timer"
+    },
+    {
+      "n": "flag"
+    },
+    {
+      "n": "equalizer"
+    },
+    {
+      "n": "list"
+    },
+    {
+      "n": "microsoft-teams-logo"
+    },
+    {
+      "n": "skype-logo"
+    },
+    {
+      "n": "plus-square"
+    },
+    {
+      "n": "swap"
+    },
+    {
+      "n": "chat"
+    },
+    {
+      "n": "chat-centered"
+    },
+    {
+      "n": "chat-centered-dots"
+    },
+    {
+      "n": "chat-centered-text"
+    },
+    {
+      "n": "chat-dots"
+    },
+    {
+      "n": "chat-text"
+    },
+    {
+      "n": "chats"
+    },
+    {
+      "n": "arrow-u-down-left"
+    },
+    {
+      "n": "arrow-u-left-down"
+    },
+    {
+      "n": "arrow-u-right-down"
+    },
+    {
+      "n": "arrow-u-up-left"
+    },
+    {
+      "n": "police-car"
+    },
+    {
+      "n": "cloud-warning"
+    },
+    {
+      "n": "cloud-x"
+    },
+    {
+      "n": "calculator"
+    },
+    {
+      "n": "math-operations"
+    },
+    {
+      "n": "compass-tool"
+    },
+    {
+      "n": "cloud-check"
+    },
+    {
+      "n": "lamp"
+    },
+    {
+      "n": "shuffle"
+    },
+    {
+      "n": "record"
+    },
+    {
+      "n": "disc"
+    },
+    {
+      "n": "camera-slash"
+    },
+    {
+      "n": "flip-horizontal"
+    },
+    {
+      "n": "flip-vertical"
+    },
+    {
+      "n": "lamp-pendant"
+    },
+    {
+      "n": "lightning-slash"
+    },
+    {
+      "n": "confetti"
+    },
+    {
+      "n": "sphere"
+    },
+    {
+      "n": "letter-circle-h"
+    },
+    {
+      "n": "linktree-logo"
+    },
+    {
+      "n": "squares-four"
+    },
+    {
+      "n": "upload"
+    },
+    {
+      "n": "voicemail"
+    },
+    {
+      "n": "spotify-logo"
+    },
+    {
+      "n": "crane-tower"
+    },
+    {
+      "n": "trolley"
+    },
+    {
+      "n": "webcam-slash"
+    },
+    {
+      "n": "push-pin-simple-slash"
+    },
+    {
+      "n": "push-pin-slash"
+    },
+    {
+      "n": "waveform"
+    },
+    {
+      "n": "text-h"
+    },
+    {
+      "n": "database"
+    },
+    {
+      "n": "hard-drive"
+    },
+    {
+      "n": "text-h-one"
+    },
+    {
+      "n": "hard-drives"
+    },
+    {
+      "n": "text-h-two"
+    },
+    {
+      "n": "text-h-three"
+    },
+    {
+      "n": "text-h-five"
+    },
+    {
+      "n": "text-h-four"
+    },
+    {
+      "n": "text-h-six"
+    },
+    {
+      "n": "broadcast"
+    },
+    {
+      "n": "playlist"
+    },
+    {
+      "n": "queue"
+    },
+    {
+      "n": "projector-screen-chart"
+    },
+    {
+      "n": "stop-circle"
+    },
+    {
+      "n": "text-t-slash"
+    },
+    {
+      "n": "arrow-fat-up"
+    },
+    {
+      "n": "graph"
+    },
+    {
+      "n": "camera"
+    },
+    {
+      "n": "minus"
+    },
+    {
+      "n": "smiley-nervous"
+    },
+    {
+      "n": "projector-screen"
+    },
+    {
+      "n": "chat-centered-slash"
+    },
+    {
+      "n": "chat-slash"
+    },
+    {
+      "n": "cloud"
+    },
+    {
+      "n": "club"
+    },
+    {
+      "n": "bluetooth-slash"
+    },
+    {
+      "n": "option"
+    },
+    {
+      "n": "cylinder"
+    },
+    {
+      "n": "arrow-counter-clockwise"
+    },
+    {
+      "n": "arrows-counter-clockwise"
+    },
+    {
+      "n": "list-plus"
+    },
+    {
+      "n": "handbag"
+    },
+    {
+      "n": "paper-plane-right"
+    },
+    {
+      "n": "paper-plane-tilt"
+    },
+    {
+      "n": "chart-scatter"
+    },
+    {
+      "n": "warehouse"
+    },
+    {
+      "n": "arrow-u-down-right"
+    },
+    {
+      "n": "arrow-u-left-up"
+    },
+    {
+      "n": "arrow-u-right-up"
+    },
+    {
+      "n": "arrow-u-up-right"
+    },
+    {
+      "n": "folder-dashed"
+    },
+    {
+      "n": "folder-simple-dashed"
+    },
+    {
+      "n": "chart-bar"
+    },
+    {
+      "n": "chart-bar-horizontal"
+    },
+    {
+      "n": "asterisk"
+    },
+    {
+      "n": "book"
+    },
+    {
+      "n": "credit-card"
+    },
+    {
+      "n": "asterisk-simple"
+    },
+    {
+      "n": "control"
+    },
+    {
+      "n": "thumbs-down"
+    },
+    {
+      "n": "finn-the-human"
+    },
+    {
+      "n": "contactless-payment"
+    },
+    {
+      "n": "chalkboard-teacher"
+    },
+    {
+      "n": "lightning-a"
+    },
+    {
+      "n": "arrows-out-simple"
+    },
+    {
+      "n": "factory"
+    },
+    {
+      "n": "car"
+    },
+    {
+      "n": "car-profile"
+    },
+    {
+      "n": "car-simple"
+    },
+    {
+      "n": "jeep"
+    },
+    {
+      "n": "book-open"
+    },
+    {
+      "n": "book-open-text"
+    },
+    {
+      "n": "crane"
+    },
+    {
+      "n": "paper-plane"
+    },
+    {
+      "n": "star-half"
+    },
+    {
+      "n": "circle-notch"
+    },
+    {
+      "n": "presentation-chart"
+    },
+    {
+      "n": "cherries"
+    },
+    {
+      "n": "keyboard"
+    },
+    {
+      "n": "book-bookmark"
+    },
+    {
+      "n": "alien"
+    },
+    {
+      "n": "bookmark"
+    },
+    {
+      "n": "scooter"
+    },
+    {
+      "n": "arrows-out"
+    },
+    {
+      "n": "bookmarks"
+    },
+    {
+      "n": "address-book-tabs"
+    },
+    {
+      "n": "flying-saucer"
+    },
+    {
+      "n": "bookmark-simple"
+    },
+    {
+      "n": "bookmarks-simple"
+    },
+    {
+      "n": "baseball-cap"
+    },
+    {
+      "n": "screencast"
+    },
+    {
+      "n": "bank"
+    },
+    {
+      "n": "motorcycle"
+    },
+    {
+      "n": "grid-four"
+    },
+    {
+      "n": "grid-nine"
+    },
+    {
+      "n": "text-aa"
+    },
+    {
+      "n": "text-t"
+    },
+    {
+      "n": "plus-minus"
+    },
+    {
+      "n": "airplay"
+    },
+    {
+      "n": "film-reel"
+    },
+    {
+      "n": "devices"
+    },
+    {
+      "n": "hamburger"
+    },
+    {
+      "n": "sort-ascending"
+    },
+    {
+      "n": "bluetooth"
+    },
+    {
+      "n": "map-pin-plus"
+    },
+    {
+      "n": "arrow-clockwise"
+    },
+    {
+      "n": "note"
+    },
+    {
+      "n": "selection-slash"
+    },
+    {
+      "n": "bluetooth-connected"
+    },
+    {
+      "n": "jar-label"
+    },
+    {
+      "n": "arrows-in-simple"
+    },
+    {
+      "n": "pint-glass"
+    },
+    {
+      "n": "lock-laminated-open"
+    },
+    {
+      "n": "lock-simple-open"
+    },
+    {
+      "n": "building-apartment"
+    },
+    {
+      "n": "sort-descending"
+    },
+    {
+      "n": "intersect-three"
+    },
+    {
+      "n": "subtitles-slash"
+    },
+    {
+      "n": "fork-knife"
+    },
+    {
+      "n": "image"
+    },
+    {
+      "n": "orange-slice"
+    },
+    {
+      "n": "device-mobile"
+    },
+    {
+      "n": "device-mobile-camera"
+    },
+    {
+      "n": "device-mobile-slash"
+    },
+    {
+      "n": "device-mobile-speaker"
+    },
+    {
+      "n": "train-regional"
+    },
+    {
+      "n": "vibrate"
+    },
+    {
+      "n": "rss"
+    },
+    {
+      "n": "video-camera"
+    },
+    {
+      "n": "text-b"
+    },
+    {
+      "n": "lock-open"
+    },
+    {
+      "n": "metronome"
+    },
+    {
+      "n": "lock-key-open"
+    },
+    {
+      "n": "google-photos-logo"
+    },
+    {
+      "n": "printer"
+    },
+    {
+      "n": "paw-print"
+    },
+    {
+      "n": "ruler"
+    },
+    {
+      "n": "aperture"
+    },
+    {
+      "n": "arrows-out-line-horizontal"
+    },
+    {
+      "n": "arrows-out-line-vertical"
+    },
+    {
+      "n": "steps"
+    },
+    {
+      "n": "brain"
+    },
+    {
+      "n": "arrows-out-cardinal"
+    },
+    {
+      "n": "person-simple-bike"
+    },
+    {
+      "n": "spinner-ball"
+    },
+    {
+      "n": "spinner-gap"
+    },
+    {
+      "n": "arrow-line-up"
+    },
+    {
+      "n": "star-four"
+    },
+    {
+      "n": "image-square"
+    },
+    {
+      "n": "images-square"
+    },
+    {
+      "n": "hospital"
+    },
+    {
+      "n": "discord-logo"
+    },
+    {
+      "n": "presentation"
+    },
+    {
+      "n": "translate"
+    },
+    {
+      "n": "images"
+    },
+    {
+      "n": "intersect-square"
+    },
+    {
+      "n": "image-broken"
+    },
+    {
+      "n": "subtitles"
+    },
+    {
+      "n": "music-notes-plus"
+    },
+    {
+      "n": "cash-register"
+    },
+    {
+      "n": "scribble-loop"
+    },
+    {
+      "n": "cube-focus"
+    },
+    {
+      "n": "tram"
+    },
+    {
+      "n": "chat-circle"
+    },
+    {
+      "n": "chat-circle-dots"
+    },
+    {
+      "n": "chat-circle-text"
+    },
+    {
+      "n": "chats-circle"
+    },
+    {
+      "n": "tag"
+    },
+    {
+      "n": "closed-captioning"
+    },
+    {
+      "n": "address-book"
+    },
+    {
+      "n": "chalkboard"
+    },
+    {
+      "n": "chalkboard-simple"
+    },
+    {
+      "n": "chat-teardrop"
+    },
+    {
+      "n": "chat-teardrop-dots"
+    },
+    {
+      "n": "chat-teardrop-text"
+    },
+    {
+      "n": "chats-teardrop"
+    },
+    {
+      "n": "bowl-steam"
+    },
+    {
+      "n": "bus"
+    },
+    {
+      "n": "line-vertical"
+    },
+    {
+      "n": "scales"
+    },
+    {
+      "n": "cursor"
+    },
+    {
+      "n": "number-circle-three"
+    },
+    {
+      "n": "gauge"
+    },
+    {
+      "n": "speedometer"
+    },
+    {
+      "n": "airplane"
+    },
+    {
+      "n": "airplane-in-flight"
+    },
+    {
+      "n": "airplane-landing"
+    },
+    {
+      "n": "airplane-takeoff"
+    },
+    {
+      "n": "airplane-taxiing"
+    },
+    {
+      "n": "airplane-tilt"
+    },
+    {
+      "n": "magic-wand"
+    },
+    {
+      "n": "lego"
+    },
+    {
+      "n": "member-of"
+    },
+    {
+      "n": "not-member-of"
+    },
+    {
+      "n": "not-subset-of"
+    },
+    {
+      "n": "not-superset-of"
+    },
+    {
+      "n": "subset-of"
+    },
+    {
+      "n": "subset-proper-of"
+    },
+    {
+      "n": "superset-of"
+    },
+    {
+      "n": "superset-proper-of"
+    },
+    {
+      "n": "bluetooth-x"
+    },
+    {
+      "n": "watch"
+    },
+    {
+      "n": "cat"
+    },
+    {
+      "n": "bird"
+    },
+    {
+      "n": "battery-charging"
+    },
+    {
+      "n": "battery-charging-vertical"
+    },
+    {
+      "n": "battery-high"
+    },
+    {
+      "n": "battery-medium"
+    },
+    {
+      "n": "battery-plus-vertical"
+    },
+    {
+      "n": "battery-vertical-full"
+    },
+    {
+      "n": "battery-vertical-high"
+    },
+    {
+      "n": "battery-vertical-low"
+    },
+    {
+      "n": "battery-vertical-medium"
+    },
+    {
+      "n": "battery-low"
+    },
+    {
+      "n": "battery-plus"
+    },
+    {
+      "n": "signature"
+    },
+    {
+      "n": "hand-pointing"
+    },
+    {
+      "n": "bug-droid"
+    },
+    {
+      "n": "house-line"
+    },
+    {
+      "n": "house-simple"
+    },
+    {
+      "n": "command"
+    },
+    {
+      "n": "tag-simple"
+    },
+    {
+      "n": "tray-arrow-down"
+    },
+    {
+      "n": "number-circle-two"
+    },
+    {
+      "n": "number-circle-one"
+    },
+    {
+      "n": "number-circle-four"
+    },
+    {
+      "n": "number-circle-zero"
+    },
+    {
+      "n": "number-circle-five"
+    },
+    {
+      "n": "number-circle-six"
+    },
+    {
+      "n": "number-circle-seven"
+    },
+    {
+      "n": "number-circle-nine"
+    },
+    {
+      "n": "number-circle-eight"
+    },
+    {
+      "n": "cable-car"
+    },
+    {
+      "n": "shield-slash"
+    },
+    {
+      "n": "arrows-clockwise"
+    },
+    {
+      "n": "train-simple"
+    },
+    {
+      "n": "train"
+    },
+    {
+      "n": "detective"
+    },
+    {
+      "n": "empty"
+    },
+    {
+      "n": "file-c"
+    },
+    {
+      "n": "file-c-sharp"
+    },
+    {
+      "n": "file-cpp"
+    },
+    {
+      "n": "file-css"
+    },
+    {
+      "n": "file-html"
+    },
+    {
+      "n": "file-py"
+    },
+    {
+      "n": "file-rs"
+    },
+    {
+      "n": "file-ts"
+    },
+    {
+      "n": "file-tsx"
+    },
+    {
+      "n": "file-vue"
+    },
+    {
+      "n": "scissors"
+    },
+    {
+      "n": "placeholder"
+    },
+    {
+      "n": "flask"
+    },
+    {
+      "n": "download"
+    },
+    {
+      "n": "unite-square"
+    },
+    {
+      "n": "text-subscript"
+    },
+    {
+      "n": "app-window"
+    },
+    {
+      "n": "boat"
+    },
+    {
+      "n": "goodreads-logo"
+    },
+    {
+      "n": "brackets-round"
+    },
+    {
+      "n": "brackets-angle"
+    },
+    {
+      "n": "code"
+    },
+    {
+      "n": "markdown-logo"
+    },
+    {
+      "n": "boules"
+    },
+    {
+      "n": "bowling-ball"
+    },
+    {
+      "n": "court-basketball"
+    },
+    {
+      "n": "football-helmet"
+    },
+    {
+      "n": "letter-circle-v"
+    },
+    {
+      "n": "engine"
+    },
+    {
+      "n": "scroll"
+    },
+    {
+      "n": "lectern"
+    },
+    {
+      "n": "intersection"
+    },
+    {
+      "n": "wheelchair-motion"
+    },
+    {
+      "n": "megaphone"
+    },
+    {
+      "n": "beanie"
+    },
+    {
+      "n": "head-circuit"
+    },
+    {
+      "n": "open-ai-logo"
+    },
+    {
+      "n": "hand-grabbing"
+    },
+    {
+      "n": "intersect"
+    },
+    {
+      "n": "unite"
+    },
+    {
+      "n": "battery-vertical-empty"
+    },
+    {
+      "n": "battery-empty"
+    },
+    {
+      "n": "binary"
+    },
+    {
+      "n": "shield-warning"
+    },
+    {
+      "n": "beach-ball"
+    },
+    {
+      "n": "vignette"
+    },
+    {
+      "n": "person-simple-ski"
+    },
+    {
+      "n": "palette"
+    },
+    {
+      "n": "moped-front"
+    },
+    {
+      "n": "spiral"
+    },
+    {
+      "n": "person-simple-snowboard"
+    },
+    {
+      "n": "list-checks"
+    },
+    {
+      "n": "taxi"
+    },
+    {
+      "n": "rewind-circle"
+    },
+    {
+      "n": "spinner"
+    },
+    {
+      "n": "archive"
+    },
+    {
+      "n": "cursor-click"
+    },
+    {
+      "n": "moped"
+    },
+    {
+      "n": "skip-back-circle"
+    },
+    {
+      "n": "robot"
+    },
+    {
+      "n": "skip-forward-circle"
+    },
+    {
+      "n": "fast-forward-circle"
+    },
+    {
+      "n": "rabbit"
+    },
+    {
+      "n": "tire"
+    },
+    {
+      "n": "sun"
+    },
+    {
+      "n": "rocket"
+    },
+    {
+      "n": "brackets-curly"
+    },
+    {
+      "n": "push-pin"
+    },
+    {
+      "n": "text-a-underline"
+    },
+    {
+      "n": "text-underline"
+    },
+    {
+      "n": "function"
+    },
+    {
+      "n": "fast-forward"
+    },
+    {
+      "n": "replit-logo"
+    },
+    {
+      "n": "paint-roller"
+    },
+    {
+      "n": "download-simple"
+    },
+    {
+      "n": "fish"
+    },
+    {
+      "n": "steering-wheel"
+    },
+    {
+      "n": "nuclear-plant"
+    },
+    {
+      "n": "solar-roof"
+    },
+    {
+      "n": "tree"
+    },
+    {
+      "n": "acorn"
+    },
+    {
+      "n": "rocket-launch"
+    },
+    {
+      "n": "van"
+    },
+    {
+      "n": "cheese"
+    },
+    {
+      "n": "rewind"
+    },
+    {
+      "n": "fish-simple"
+    },
+    {
+      "n": "sun-dim"
+    },
+    {
+      "n": "film-script"
+    },
+    {
+      "n": "read-cv-logo"
+    },
+    {
+      "n": "popcorn"
+    },
+    {
+      "n": "webcam"
+    },
+    {
+      "n": "barbell"
+    },
+    {
+      "n": "carrot"
+    },
+    {
+      "n": "beer-bottle"
+    },
+    {
+      "n": "beer-stein"
+    },
+    {
+      "n": "file-cloud"
+    },
+    {
+      "n": "arrows-split"
+    },
+    {
+      "n": "steam-logo"
+    },
+    {
+      "n": "box-arrow-down"
+    },
+    {
+      "n": "chat-circle-slash"
+    },
+    {
+      "n": "brandy"
+    },
+    {
+      "n": "person-simple-swim"
+    },
+    {
+      "n": "tea-bag"
+    },
+    {
+      "n": "radio"
+    },
+    {
+      "n": "pulse"
+    },
+    {
+      "n": "drop-half"
+    },
+    {
+      "n": "drop-half-bottom"
+    },
+    {
+      "n": "stairs"
+    },
+    {
+      "n": "heartbeat"
+    },
+    {
+      "n": "gavel"
+    },
+    {
+      "n": "dresser"
+    },
+    {
+      "n": "warning-octagon"
+    },
+    {
+      "n": "drop"
+    },
+    {
+      "n": "scan-smiley"
+    },
+    {
+      "n": "chart-line"
+    },
+    {
+      "n": "chart-line-down"
+    },
+    {
+      "n": "chart-line-up"
+    },
+    {
+      "n": "map-pin-area"
+    },
+    {
+      "n": "map-pin-line"
+    },
+    {
+      "n": "map-pin-simple"
+    },
+    {
+      "n": "map-pin-simple-area"
+    },
+    {
+      "n": "map-pin-simple-line"
+    },
+    {
+      "n": "virtual-reality"
+    },
+    {
+      "n": "city"
+    },
+    {
+      "n": "person-simple-throw"
+    },
+    {
+      "n": "footprints"
+    },
+    {
+      "n": "desk"
+    },
+    {
+      "n": "sunglasses"
+    },
+    {
+      "n": "virus"
+    },
+    {
+      "n": "drop-slash"
+    },
+    {
+      "n": "path"
+    },
+    {
+      "n": "football"
+    },
+    {
+      "n": "soccer-ball"
+    },
+    {
+      "n": "arrows-in"
+    },
+    {
+      "n": "arrows-in-cardinal"
+    },
+    {
+      "n": "feather"
+    },
+    {
+      "n": "drop-simple"
+    },
+    {
+      "n": "file-pdf"
+    },
+    {
+      "n": "chat-teardrop-slash"
+    },
+    {
+      "n": "device-tablet"
+    },
+    {
+      "n": "device-tablet-camera"
+    },
+    {
+      "n": "device-tablet-speaker"
+    },
+    {
+      "n": "wheelchair"
+    },
+    {
+      "n": "facebook-logo"
+    },
+    {
+      "n": "fediverse-logo"
+    },
+    {
+      "n": "mastodon-logo"
+    },
+    {
+      "n": "messenger-logo"
+    },
+    {
+      "n": "meta-logo"
+    },
+    {
+      "n": "pinterest-logo"
+    },
+    {
+      "n": "reddit-logo"
+    },
+    {
+      "n": "threads-logo"
+    },
+    {
+      "n": "tiktok-logo"
+    },
+    {
+      "n": "tumblr-logo"
+    },
+    {
+      "n": "twitter-logo"
+    },
+    {
+      "n": "x-logo"
+    },
+    {
+      "n": "slideshow"
+    },
+    {
+      "n": "atom"
+    },
+    {
+      "n": "jar"
+    },
+    {
+      "n": "pipe"
+    },
+    {
+      "n": "google-cardboard-logo"
+    },
+    {
+      "n": "paragraph"
+    },
+    {
+      "n": "text-italic"
+    },
+    {
+      "n": "ice-cream"
+    },
+    {
+      "n": "map-pin"
+    },
+    {
+      "n": "hand-waving"
+    },
+    {
+      "n": "device-rotate"
+    },
+    {
+      "n": "tag-chevron"
+    },
+    {
+      "n": "text-superscript"
+    },
+    {
+      "n": "car-battery"
+    },
+    {
+      "n": "radical"
+    },
+    {
+      "n": "snapchat-logo"
+    },
+    {
+      "n": "linux-logo"
+    },
+    {
+      "n": "minus-circle"
+    },
+    {
+      "n": "dog"
+    },
+    {
+      "n": "drone"
+    },
+    {
+      "n": "asclepius"
+    },
+    {
+      "n": "orange"
+    },
+    {
+      "n": "ticket"
+    },
+    {
+      "n": "notches"
+    },
+    {
+      "n": "boxing-glove"
+    },
+    {
+      "n": "notion-logo"
+    },
+    {
+      "n": "avocado"
+    },
+    {
+      "n": "basketball"
+    },
+    {
+      "n": "person-simple-tai-chi"
+    },
+    {
+      "n": "lightning"
+    },
+    {
+      "n": "thermometer-cold"
+    },
+    {
+      "n": "greater-than"
+    },
+    {
+      "n": "gift"
+    },
+    {
+      "n": "target"
+    },
+    {
+      "n": "balloon"
+    },
+    {
+      "n": "cricket"
+    },
+    {
+      "n": "magnet-straight"
+    },
+    {
+      "n": "boot"
+    },
+    {
+      "n": "list-dashes"
+    },
+    {
+      "n": "magnet"
+    },
+    {
+      "n": "push-pin-simple"
+    },
+    {
+      "n": "certificate"
+    },
+    {
+      "n": "slack-logo"
+    },
+    {
+      "n": "table"
+    },
+    {
+      "n": "pizza"
+    },
+    {
+      "n": "webhooks-logo"
+    },
+    {
+      "n": "pepper"
+    },
+    {
+      "n": "fire"
+    },
+    {
+      "n": "flame"
+    },
+    {
+      "n": "x-circle"
+    },
+    {
+      "n": "sneaker-move"
+    },
+    {
+      "n": "spade"
+    },
+    {
+      "n": "person-arms-spread"
+    },
+    {
+      "n": "mask-happy"
+    },
+    {
+      "n": "wine"
+    },
+    {
+      "n": "bed"
+    },
+    {
+      "n": "file-js"
+    },
+    {
+      "n": "file-jsx"
+    },
+    {
+      "n": "usb"
+    },
+    {
+      "n": "eyedropper-sample"
+    },
+    {
+      "n": "paint-brush-household"
+    },
+    {
+      "n": "strategy"
+    },
+    {
+      "n": "volleyball"
+    },
+    {
+      "n": "bandaids"
+    },
+    {
+      "n": "gender-male"
+    },
+    {
+      "n": "scribble"
+    },
+    {
+      "n": "bowl-food"
+    },
+    {
+      "n": "ping-pong"
+    },
+    {
+      "n": "sneaker"
+    },
+    {
+      "n": "union"
+    },
+    {
+      "n": "popsicle"
+    },
+    {
+      "n": "baseball"
+    },
+    {
+      "n": "coffee-bean"
+    },
+    {
+      "n": "file-video"
+    },
+    {
+      "n": "coffee"
+    },
+    {
+      "n": "eyeglasses"
+    },
+    {
+      "n": "linkedin-logo"
+    },
+    {
+      "n": "mountains"
+    },
+    {
+      "n": "horse"
+    },
+    {
+      "n": "visor"
+    },
+    {
+      "n": "skip-back"
+    },
+    {
+      "n": "split-horizontal"
+    },
+    {
+      "n": "film-slate"
+    },
+    {
+      "n": "baseball-helmet"
+    },
+    {
+      "n": "tennis-ball"
+    },
+    {
+      "n": "swimming-pool"
+    },
+    {
+      "n": "x-square"
+    },
+    {
+      "n": "skip-forward"
+    },
+    {
+      "n": "needle"
+    },
+    {
+      "n": "farm"
+    },
+    {
+      "n": "cloud-moon"
+    },
+    {
+      "n": "campfire"
+    },
+    {
+      "n": "three-d"
+    },
+    {
+      "n": "brackets-square"
+    },
+    {
+      "n": "thermometer-simple"
+    },
+    {
+      "n": "trophy"
+    },
+    {
+      "n": "bug"
+    },
+    {
+      "n": "music-note-simple"
+    },
+    {
+      "n": "music-notes"
+    },
+    {
+      "n": "music-notes-simple"
+    },
+    {
+      "n": "chair"
+    },
+    {
+      "n": "couch"
+    },
+    {
+      "n": "office-chair"
+    },
+    {
+      "n": "upload-simple"
+    },
+    {
+      "n": "solar-panel"
+    },
+    {
+      "n": "app-store-logo"
+    },
+    {
+      "n": "apple-logo"
+    },
+    {
+      "n": "apple-podcasts-logo"
+    },
+    {
+      "n": "graphics-card"
+    },
+    {
+      "n": "waves"
+    },
+    {
+      "n": "test-tube"
+    },
+    {
+      "n": "subtract-square"
+    },
+    {
+      "n": "music-note"
+    },
+    {
+      "n": "cpu"
+    },
+    {
+      "n": "ladder-simple"
+    },
+    {
+      "n": "paint-brush-broad"
+    },
+    {
+      "n": "fire-simple"
+    },
+    {
+      "n": "split-vertical"
+    },
+    {
+      "n": "bug-beetle"
+    },
+    {
+      "n": "coda-logo"
+    },
+    {
+      "n": "island"
+    },
+    {
+      "n": "computer-tower"
+    },
+    {
+      "n": "desktop-tower"
+    },
+    {
+      "n": "camera-rotate"
+    },
+    {
+      "n": "microsoft-powerpoint-logo"
+    },
+    {
+      "n": "laptop"
+    },
+    {
+      "n": "thermometer-hot"
+    },
+    {
+      "n": "ladder"
+    },
+    {
+      "n": "twitch-logo"
+    },
+    {
+      "n": "moon"
+    },
+    {
+      "n": "list-bullets"
+    },
+    {
+      "n": "desktop"
+    },
+    {
+      "n": "hurricane"
+    },
+    {
+      "n": "circuitry"
+    },
+    {
+      "n": "flower"
+    },
+    {
+      "n": "file-x"
+    },
+    {
+      "n": "dice-three"
+    },
+    {
+      "n": "percent"
+    },
+    {
+      "n": "greater-than-or-equal"
+    },
+    {
+      "n": "goggles"
+    },
+    {
+      "n": "youtube-logo"
+    },
+    {
+      "n": "game-controller"
+    },
+    {
+      "n": "treasure-chest"
+    },
+    {
+      "n": "list-numbers"
+    },
+    {
+      "n": "less-than"
+    },
+    {
+      "n": "subtract"
+    },
+    {
+      "n": "armchair"
+    },
+    {
+      "n": "baby"
+    },
+    {
+      "n": "puzzle-piece"
+    },
+    {
+      "n": "thermometer"
+    },
+    {
+      "n": "racquet"
+    },
+    {
+      "n": "file-sql"
+    },
+    {
+      "n": "golf"
+    },
+    {
+      "n": "crown"
+    },
+    {
+      "n": "tree-view"
+    },
+    {
+      "n": "crown-cross"
+    },
+    {
+      "n": "crown-simple"
+    },
+    {
+      "n": "selection-inverse"
+    },
+    {
+      "n": "number-square-three"
+    },
+    {
+      "n": "poker-chip"
+    },
+    {
+      "n": "telegram-logo"
+    },
+    {
+      "n": "whatsapp-logo"
+    },
+    {
+      "n": "terminal-window"
+    },
+    {
+      "n": "perspective"
+    },
+    {
+      "n": "biohazard"
+    },
+    {
+      "n": "divide"
+    },
+    {
+      "n": "park"
+    },
+    {
+      "n": "leaf"
+    },
+    {
+      "n": "file-image"
+    },
+    {
+      "n": "file-jpg"
+    },
+    {
+      "n": "flower-tulip"
+    },
+    {
+      "n": "coat-hanger"
+    },
+    {
+      "n": "cowboy-hat"
+    },
+    {
+      "n": "hoodie"
+    },
+    {
+      "n": "shirt-folded"
+    },
+    {
+      "n": "sock"
+    },
+    {
+      "n": "t-shirt"
+    },
+    {
+      "n": "dice-two"
+    },
+    {
+      "n": "sun-horizon"
+    },
+    {
+      "n": "dice-one"
+    },
+    {
+      "n": "crosshair-simple"
+    },
+    {
+      "n": "crosshair"
+    },
+    {
+      "n": "dice-four"
+    },
+    {
+      "n": "dice-five"
+    },
+    {
+      "n": "dice-six"
+    },
+    {
+      "n": "cactus"
+    },
+    {
+      "n": "moon-stars"
+    },
+    {
+      "n": "terminal"
+    },
+    {
+      "n": "file-zip"
+    },
+    {
+      "n": "memory"
+    },
+    {
+      "n": "kanban"
+    },
+    {
+      "n": "file-png"
+    },
+    {
+      "n": "tree-evergreen"
+    },
+    {
+      "n": "subway"
+    },
+    {
+      "n": "paint-brush"
+    },
+    {
+      "n": "tornado"
+    },
+    {
+      "n": "sticker"
+    },
+    {
+      "n": "number-square-two"
+    },
+    {
+      "n": "syringe"
+    },
+    {
+      "n": "number-square-one"
+    },
+    {
+      "n": "picture-in-picture"
+    },
+    {
+      "n": "number-three"
+    },
+    {
+      "n": "number-square-four"
+    },
+    {
+      "n": "link-simple"
+    },
+    {
+      "n": "link-simple-horizontal"
+    },
+    {
+      "n": "number-square-zero"
+    },
+    {
+      "n": "number-zero"
+    },
+    {
+      "n": "number-square-five"
+    },
+    {
+      "n": "number-square-six"
+    },
+    {
+      "n": "bread"
+    },
+    {
+      "n": "number-seven"
+    },
+    {
+      "n": "number-square-seven"
+    },
+    {
+      "n": "joystick"
+    },
+    {
+      "n": "number-nine"
+    },
+    {
+      "n": "number-square-nine"
+    },
+    {
+      "n": "number-eight"
+    },
+    {
+      "n": "number-square-eight"
+    },
+    {
+      "n": "windmill"
+    },
+    {
+      "n": "baby-carriage"
+    },
+    {
+      "n": "prescription"
+    },
+    {
+      "n": "gender-female"
+    },
+    {
+      "n": "flag-checkered"
+    },
+    {
+      "n": "link-simple-break"
+    },
+    {
+      "n": "link-simple-horizontal-break"
+    },
+    {
+      "n": "letter-circle-p"
+    },
+    {
+      "n": "number-one"
+    },
+    {
+      "n": "selection-all"
+    },
+    {
+      "n": "paint-bucket"
+    },
+    {
+      "n": "bathtub"
+    },
+    {
+      "n": "shower"
+    },
+    {
+      "n": "person-simple-hike"
+    },
+    {
+      "n": "number-two"
+    },
+    {
+      "n": "number-four"
+    },
+    {
+      "n": "stool"
+    },
+    {
+      "n": "number-five"
+    },
+    {
+      "n": "number-six"
+    },
+    {
+      "n": "wind"
+    },
+    {
+      "n": "tree-structure"
+    },
+    {
+      "n": "toilet-paper"
+    },
+    {
+      "n": "hands-praying"
+    },
+    {
+      "n": "file-code"
+    },
+    {
+      "n": "file-ini"
+    },
+    {
+      "n": "file-txt"
+    },
+    {
+      "n": "less-than-or-equal"
+    },
+    {
+      "n": "belt"
+    },
+    {
+      "n": "medal"
+    },
+    {
+      "n": "tipi"
+    },
+    {
+      "n": "not-equals"
+    },
+    {
+      "n": "fallout-shelter"
+    },
+    {
+      "n": "pill"
+    },
+    {
+      "n": "minus-square"
+    },
+    {
+      "n": "chef-hat"
+    },
+    {
+      "n": "bulldozer"
+    },
+    {
+      "n": "towel"
+    },
+    {
+      "n": "megaphone-simple"
+    },
+    {
+      "n": "gradient"
+    },
+    {
+      "n": "tractor"
+    },
+    {
+      "n": "file-svg"
+    },
+    {
+      "n": "mask-sad"
+    },
+    {
+      "n": "infinity"
+    },
+    {
+      "n": "meteor"
+    },
+    {
+      "n": "medal-military"
+    },
+    {
+      "n": "clover"
+    },
+    {
+      "n": "tree-palm"
+    },
+    {
+      "n": "tilde"
+    },
+    {
+      "n": "tent"
+    },
+    {
+      "n": "umbrella"
+    },
+    {
+      "n": "cloud-fog"
+    },
+    {
+      "n": "broom"
+    },
+    {
+      "n": "code-block"
+    },
+    {
+      "n": "code-simple"
+    },
+    {
+      "n": "call-bell"
+    },
+    {
+      "n": "exclude"
+    },
+    {
+      "n": "bomb"
+    },
+    {
+      "n": "butterfly"
+    },
+    {
+      "n": "barn"
+    },
+    {
+      "n": "dress"
+    },
+    {
+      "n": "pants"
+    },
+    {
+      "n": "picnic-table"
+    },
+    {
+      "n": "flower-lotus"
+    },
+    {
+      "n": "tooth"
+    },
+    {
+      "n": "washing-machine"
+    },
+    {
+      "n": "plug-charging"
+    },
+    {
+      "n": "high-heel"
+    },
+    {
+      "n": "toilet"
+    },
+    {
+      "n": "swatches"
+    },
+    {
+      "n": "charging-station"
+    },
+    {
+      "n": "plugs-connected"
+    },
+    {
+      "n": "plant"
+    },
+    {
+      "n": "eyedropper"
+    },
+    {
+      "n": "file-doc"
+    },
+    {
+      "n": "plug"
+    },
+    {
+      "n": "cooking-pot"
+    },
+    {
+      "n": "equals"
+    },
+    {
+      "n": "approximate-equals"
+    },
+    {
+      "n": "hand-soap"
+    },
+    {
+      "n": "escalator-down"
+    },
+    {
+      "n": "escalator-up"
+    },
+    {
+      "n": "file-archive"
+    },
+    {
+      "n": "face-mask"
+    },
+    {
+      "n": "plugs"
+    },
+    {
+      "n": "sword"
+    },
+    {
+      "n": "oven"
+    },
+    {
+      "n": "link-break"
+    },
+    {
+      "n": "spray-bottle"
+    },
+    {
+      "n": "church"
+    },
+    {
+      "n": "tray-arrow-up"
+    },
+    {
+      "n": "cloud-lightning"
+    },
+    {
+      "n": "git-fork"
+    },
+    {
+      "n": "git-merge"
+    },
+    {
+      "n": "snowflake"
+    },
+    {
+      "n": "file-ppt"
+    },
+    {
+      "n": "mosque"
+    },
+    {
+      "n": "cigarette"
+    },
+    {
+      "n": "cigarette-slash"
+    },
+    {
+      "n": "github-logo"
+    },
+    {
+      "n": "gitlab-logo"
+    },
+    {
+      "n": "gitlab-logo-simple"
+    },
+    {
+      "n": "cloud-sun"
+    },
+    {
+      "n": "gender-intersex"
+    },
+    {
+      "n": "list-heart"
+    },
+    {
+      "n": "list-star"
+    },
+    {
+      "n": "potted-plant"
+    },
+    {
+      "n": "git-diff"
+    },
+    {
+      "n": "rainbow"
+    },
+    {
+      "n": "eject"
+    },
+    {
+      "n": "synagogue"
+    },
+    {
+      "n": "gif"
+    },
+    {
+      "n": "rainbow-cloud"
+    },
+    {
+      "n": "trademark-registered"
+    },
+    {
+      "n": "exclude-square"
+    },
+    {
+      "n": "pinwheel"
+    },
+    {
+      "n": "git-branch"
+    },
+    {
+      "n": "grains-slash"
+    },
+    {
+      "n": "elevator"
+    },
+    {
+      "n": "cloud-rain"
+    },
+    {
+      "n": "hair-dryer"
+    },
+    {
+      "n": "file-xls"
+    },
+    {
+      "n": "eject-simple"
+    },
+    {
+      "n": "fan"
+    },
+    {
+      "n": "dna"
+    },
+    {
+      "n": "trademark"
+    },
+    {
+      "n": "cloud-snow"
+    },
+    {
+      "n": "gas-can"
+    },
+    {
+      "n": "gas-pump"
+    },
+    {
+      "n": "grains"
+    },
+    {
+      "n": "bone"
+    },
+    {
+      "n": "umbrella-simple"
+    },
+    {
+      "n": "windows-logo"
+    },
+    {
+      "n": "git-commit"
+    },
+    {
+      "n": "git-pull-request"
+    },
+    {
+      "n": "flow-arrow"
+    },
+    {
+      "n": "cow"
+    },
+    {
+      "n": "codepen-logo"
+    },
+    {
+      "n": "codesandbox-logo"
+    },
+    {
+      "n": "microsoft-excel-logo"
+    },
+    {
+      "n": "skull"
+    },
+    {
+      "n": "gender-nonbinary"
+    },
+    {
+      "n": "gender-transgender"
+    },
+    {
+      "n": "ghost"
+    },
+    {
+      "n": "shooting-star"
+    },
+    {
+      "n": "gender-neuter"
+    },
+    {
+      "n": "castle-turret"
+    },
+    {
+      "n": "checkerboard"
+    },
+    {
+      "n": "headlights"
+    },
+    {
+      "n": "matrix-logo"
+    },
+    {
+      "n": "patreon-logo"
+    },
+    {
+      "n": "phosphor-logo"
+    },
+    {
+      "n": "rug"
+    },
+    {
+      "n": "selection-background"
+    },
+    {
+      "n": "selection-foreground"
+    },
+    {
+      "n": "wechat-logo"
+    },
+    {
+      "n": "yarn"
+    }
+  ]
+}

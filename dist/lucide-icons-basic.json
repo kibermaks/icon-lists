@@ -1,0 +1,6551 @@
+{
+  "countOfIcons": 2181,
+  "countOfCategories": 0,
+  "countOfTags": 0,
+  "categories": [],
+  "icons": [
+    {
+      "n": "list-filter-plus"
+    },
+    {
+      "n": "loader-circle"
+    },
+    {
+      "n": "user"
+    },
+    {
+      "n": "rotate-ccw-key"
+    },
+    {
+      "n": "settings"
+    },
+    {
+      "n": "dome"
+    },
+    {
+      "n": "check"
+    },
+    {
+      "n": "text-cursor-input"
+    },
+    {
+      "n": "funnel"
+    },
+    {
+      "n": "map-pin-house"
+    },
+    {
+      "n": "square-dashed-text"
+    },
+    {
+      "n": "shield-house"
+    },
+    {
+      "n": "contact"
+    },
+    {
+      "n": "house"
+    },
+    {
+      "n": "list"
+    },
+    {
+      "n": "globe-check"
+    },
+    {
+      "n": "badge-info"
+    },
+    {
+      "n": "view"
+    },
+    {
+      "n": "blinds"
+    },
+    {
+      "n": "layout-panel-top"
+    },
+    {
+      "n": "picture-in-picture"
+    },
+    {
+      "n": "menu"
+    },
+    {
+      "n": "search"
+    },
+    {
+      "n": "cookie"
+    },
+    {
+      "n": "map-pin-off"
+    },
+    {
+      "n": "search-exclamation-point"
+    },
+    {
+      "n": "app-window"
+    },
+    {
+      "n": "panels-top-left"
+    },
+    {
+      "n": "laptop"
+    },
+    {
+      "n": "chevrons-left-right-ellipsis"
+    },
+    {
+      "n": "ethernet-port"
+    },
+    {
+      "n": "margin"
+    },
+    {
+      "n": "square-padding"
+    },
+    {
+      "n": "display-port"
+    },
+    {
+      "n": "square-arrow-up-enter"
+    },
+    {
+      "n": "building"
+    },
+    {
+      "n": "layout-template"
+    },
+    {
+      "n": "doghouse"
+    },
+    {
+      "n": "grid-2x2"
+    },
+    {
+      "n": "grid-3x2"
+    },
+    {
+      "n": "layout-panel-left"
+    },
+    {
+      "n": "globe-ban"
+    },
+    {
+      "n": "chart-network"
+    },
+    {
+      "n": "search-slash"
+    },
+    {
+      "n": "sliders-vertical"
+    },
+    {
+      "n": "sliders-horizontal"
+    },
+    {
+      "n": "regex"
+    },
+    {
+      "n": "copy-minus"
+    },
+    {
+      "n": "copy-plus"
+    },
+    {
+      "n": "corner-left-down"
+    },
+    {
+      "n": "corner-left-up"
+    },
+    {
+      "n": "corner-right-down"
+    },
+    {
+      "n": "corner-right-up"
+    },
+    {
+      "n": "corner-up-left"
+    },
+    {
+      "n": "corner-up-right"
+    },
+    {
+      "n": "database-plus"
+    },
+    {
+      "n": "maximize-2"
+    },
+    {
+      "n": "minimize-2"
+    },
+    {
+      "n": "route-arrow-right"
+    },
+    {
+      "n": "armenian-dram"
+    },
+    {
+      "n": "tangent"
+    },
+    {
+      "n": "notebook-tabs"
+    },
+    {
+      "n": "bolt"
+    },
+    {
+      "n": "wrench-off"
+    },
+    {
+      "n": "mail-badge"
+    },
+    {
+      "n": "panel-right-open"
+    },
+    {
+      "n": "delete"
+    },
+    {
+      "n": "panel-left-open"
+    },
+    {
+      "n": "circle-chevron-down"
+    },
+    {
+      "n": "user-round-star"
+    },
+    {
+      "n": "iteration-ccw"
+    },
+    {
+      "n": "link"
+    },
+    {
+      "n": "landmark"
+    },
+    {
+      "n": "iteration-cw"
+    },
+    {
+      "n": "octagon"
+    },
+    {
+      "n": "birdhouse"
+    },
+    {
+      "n": "panel-top-open"
+    },
+    {
+      "n": "remove-formatting"
+    },
+    {
+      "n": "hard-drive-upload"
+    },
+    {
+      "n": "squircle"
+    },
+    {
+      "n": "text-align-justify"
+    },
+    {
+      "n": "circle-letter-y"
+    },
+    {
+      "n": "letter-y"
+    },
+    {
+      "n": "square-letter-y"
+    },
+    {
+      "n": "square-dashed-plus"
+    },
+    {
+      "n": "certificate"
+    },
+    {
+      "n": "columns-2-plus-left"
+    },
+    {
+      "n": "columns-2-plus-right"
+    },
+    {
+      "n": "mouse-pointer"
+    },
+    {
+      "n": "panel-bottom-dashed"
+    },
+    {
+      "n": "panel-right-dashed"
+    },
+    {
+      "n": "circle-percent"
+    },
+    {
+      "n": "diamond-percent"
+    },
+    {
+      "n": "square-percent"
+    },
+    {
+      "n": "lasso"
+    },
+    {
+      "n": "currency"
+    },
+    {
+      "n": "file"
+    },
+    {
+      "n": "grid-2x2-check"
+    },
+    {
+      "n": "grid-2x2-plus"
+    },
+    {
+      "n": "grid-2x2-x"
+    },
+    {
+      "n": "highlighter"
+    },
+    {
+      "n": "variable"
+    },
+    {
+      "n": "square-off"
+    },
+    {
+      "n": "square-menu"
+    },
+    {
+      "n": "panel-top-dashed"
+    },
+    {
+      "n": "mail-dot"
+    },
+    {
+      "n": "file-clock"
+    },
+    {
+      "n": "x"
+    },
+    {
+      "n": "refresh-cw-off"
+    },
+    {
+      "n": "calendar-chevrons-left"
+    },
+    {
+      "n": "calendar-chevrons-right"
+    },
+    {
+      "n": "scan-face"
+    },
+    {
+      "n": "earth"
+    },
+    {
+      "n": "text-cursor"
+    },
+    {
+      "n": "globe"
+    },
+    {
+      "n": "arrow-big-left"
+    },
+    {
+      "n": "phone-log"
+    },
+    {
+      "n": "panel-bottom-open"
+    },
+    {
+      "n": "sparkles"
+    },
+    {
+      "n": "braces-sigma"
+    },
+    {
+      "n": "copy-slash"
+    },
+    {
+      "n": "octagon-x"
+    },
+    {
+      "n": "glass-water"
+    },
+    {
+      "n": "layout-grid"
+    },
+    {
+      "n": "heart-plus"
+    },
+    {
+      "n": "speech"
+    },
+    {
+      "n": "image-down"
+    },
+    {
+      "n": "shelving-unit"
+    },
+    {
+      "n": "circle-pile"
+    },
+    {
+      "n": "trash-off"
+    },
+    {
+      "n": "notebook-text"
+    },
+    {
+      "n": "square"
+    },
+    {
+      "n": "chevron-left"
+    },
+    {
+      "n": "wine"
+    },
+    {
+      "n": "chart-radar"
+    },
+    {
+      "n": "circle-list"
+    },
+    {
+      "n": "upload"
+    },
+    {
+      "n": "pin"
+    },
+    {
+      "n": "mail-question-mark"
+    },
+    {
+      "n": "folder-dot"
+    },
+    {
+      "n": "git-pull-request-closed"
+    },
+    {
+      "n": "airplay"
+    },
+    {
+      "n": "circle-chevron-left"
+    },
+    {
+      "n": "circle-euro"
+    },
+    {
+      "n": "square-chevron-down"
+    },
+    {
+      "n": "at-sign"
+    },
+    {
+      "n": "stamp"
+    },
+    {
+      "n": "type-outline"
+    },
+    {
+      "n": "search-x"
+    },
+    {
+      "n": "radical"
+    },
+    {
+      "n": "square-radical"
+    },
+    {
+      "n": "circle-chevron-up"
+    },
+    {
+      "n": "keyboard"
+    },
+    {
+      "n": "list-chevrons-down-up"
+    },
+    {
+      "n": "list-chevrons-up-down"
+    },
+    {
+      "n": "list-collapse"
+    },
+    {
+      "n": "square-chevron-left"
+    },
+    {
+      "n": "panel-left-dashed"
+    },
+    {
+      "n": "clock"
+    },
+    {
+      "n": "alarm-clock-check"
+    },
+    {
+      "n": "vibrate-off"
+    },
+    {
+      "n": "houses"
+    },
+    {
+      "n": "corner-down-left"
+    },
+    {
+      "n": "move"
+    },
+    {
+      "n": "frame"
+    },
+    {
+      "n": "text-align-start"
+    },
+    {
+      "n": "laser"
+    },
+    {
+      "n": "chevron-first"
+    },
+    {
+      "n": "reply"
+    },
+    {
+      "n": "paintbrush"
+    },
+    {
+      "n": "panel-top-bottom-dashed"
+    },
+    {
+      "n": "pi"
+    },
+    {
+      "n": "square-pi"
+    },
+    {
+      "n": "component"
+    },
+    {
+      "n": "database-backup"
+    },
+    {
+      "n": "church"
+    },
+    {
+      "n": "bell"
+    },
+    {
+      "n": "eighth-notes"
+    },
+    {
+      "n": "sixteenth-notes"
+    },
+    {
+      "n": "square-list"
+    },
+    {
+      "n": "list-check"
+    },
+    {
+      "n": "coins"
+    },
+    {
+      "n": "app-window-mac-minus"
+    },
+    {
+      "n": "app-window-minus"
+    },
+    {
+      "n": "phi"
+    },
+    {
+      "n": "move-diagonal"
+    },
+    {
+      "n": "move-horizontal"
+    },
+    {
+      "n": "move-vertical"
+    },
+    {
+      "n": "train-track"
+    },
+    {
+      "n": "phone"
+    },
+    {
+      "n": "square-arrow-down-left-enter"
+    },
+    {
+      "n": "diff"
+    },
+    {
+      "n": "panel-bottom-close"
+    },
+    {
+      "n": "panel-left-close"
+    },
+    {
+      "n": "panel-right-close"
+    },
+    {
+      "n": "layout-arrow-down"
+    },
+    {
+      "n": "corner-down-right"
+    },
+    {
+      "n": "file-box"
+    },
+    {
+      "n": "circle-letter-i"
+    },
+    {
+      "n": "square-letter-i"
+    },
+    {
+      "n": "star-x"
+    },
+    {
+      "n": "vote"
+    },
+    {
+      "n": "arrow-down-from-line"
+    },
+    {
+      "n": "arrow-right-from-line"
+    },
+    {
+      "n": "arrow-up-to-line"
+    },
+    {
+      "n": "file-down"
+    },
+    {
+      "n": "save-check"
+    },
+    {
+      "n": "app-window-mac-plus"
+    },
+    {
+      "n": "app-window-plus"
+    },
+    {
+      "n": "message-circle-more"
+    },
+    {
+      "n": "message-square-more"
+    },
+    {
+      "n": "smartphone-user-round"
+    },
+    {
+      "n": "door-closed-package"
+    },
+    {
+      "n": "id-card"
+    },
+    {
+      "n": "panel-left-right-dashed"
+    },
+    {
+      "n": "omega"
+    },
+    {
+      "n": "door-stairwell"
+    },
+    {
+      "n": "badge-exclamation-point"
+    },
+    {
+      "n": "list-indent-decrease"
+    },
+    {
+      "n": "list-indent-increase"
+    },
+    {
+      "n": "arrow-big-right"
+    },
+    {
+      "n": "inbox"
+    },
+    {
+      "n": "save-plus"
+    },
+    {
+      "n": "receipt-text"
+    },
+    {
+      "n": "square-arrow-left-exit"
+    },
+    {
+      "n": "opacity"
+    },
+    {
+      "n": "question-mark"
+    },
+    {
+      "n": "credit-card-plus"
+    },
+    {
+      "n": "forward"
+    },
+    {
+      "n": "replace"
+    },
+    {
+      "n": "rectangle-vertical"
+    },
+    {
+      "n": "eraser"
+    },
+    {
+      "n": "banknote"
+    },
+    {
+      "n": "map-minus"
+    },
+    {
+      "n": "list-todo"
+    },
+    {
+      "n": "smartphone-nfc"
+    },
+    {
+      "n": "folder-bookmark"
+    },
+    {
+      "n": "nfc"
+    },
+    {
+      "n": "book-plus"
+    },
+    {
+      "n": "cpu-ai"
+    },
+    {
+      "n": "circle-equal"
+    },
+    {
+      "n": "moon-star"
+    },
+    {
+      "n": "star"
+    },
+    {
+      "n": "feather"
+    },
+    {
+      "n": "parking-meter"
+    },
+    {
+      "n": "shredder"
+    },
+    {
+      "n": "mail"
+    },
+    {
+      "n": "download"
+    },
+    {
+      "n": "square-arrow-left"
+    },
+    {
+      "n": "folder"
+    },
+    {
+      "n": "radio-receiver"
+    },
+    {
+      "n": "circle-play"
+    },
+    {
+      "n": "circle-stop"
+    },
+    {
+      "n": "file-video-camera"
+    },
+    {
+      "n": "folder-cog"
+    },
+    {
+      "n": "square-stop"
+    },
+    {
+      "n": "form"
+    },
+    {
+      "n": "message-square-share"
+    },
+    {
+      "n": "piano"
+    },
+    {
+      "n": "columns-3-cog"
+    },
+    {
+      "n": "square-text"
+    },
+    {
+      "n": "map-pin-search"
+    },
+    {
+      "n": "fingerprint-pattern"
+    },
+    {
+      "n": "folders"
+    },
+    {
+      "n": "circle-small"
+    },
+    {
+      "n": "headphones"
+    },
+    {
+      "n": "circle-arrow-up"
+    },
+    {
+      "n": "key"
+    },
+    {
+      "n": "notebook-dot"
+    },
+    {
+      "n": "ticket-slash"
+    },
+    {
+      "n": "football-helmet"
+    },
+    {
+      "n": "car"
+    },
+    {
+      "n": "square-dashed"
+    },
+    {
+      "n": "import"
+    },
+    {
+      "n": "triangle"
+    },
+    {
+      "n": "sparkle"
+    },
+    {
+      "n": "hexagon"
+    },
+    {
+      "n": "layout-grid-circles"
+    },
+    {
+      "n": "bring-to-front"
+    },
+    {
+      "n": "ambulance"
+    },
+    {
+      "n": "hand-grab"
+    },
+    {
+      "n": "info"
+    },
+    {
+      "n": "refresh-ccw"
+    },
+    {
+      "n": "refresh-cw"
+    },
+    {
+      "n": "trash"
+    },
+    {
+      "n": "undo-dot"
+    },
+    {
+      "n": "rotate-cw"
+    },
+    {
+      "n": "square-arrow-right-enter"
+    },
+    {
+      "n": "play"
+    },
+    {
+      "n": "rectangle-horizontal-play"
+    },
+    {
+      "n": "arrows-up-from-line"
+    },
+    {
+      "n": "origami"
+    },
+    {
+      "n": "send"
+    },
+    {
+      "n": "navigation"
+    },
+    {
+      "n": "lock"
+    },
+    {
+      "n": "pentagon"
+    },
+    {
+      "n": "clipboard-type"
+    },
+    {
+      "n": "file-heart"
+    },
+    {
+      "n": "folder-heart"
+    },
+    {
+      "n": "clock-arrow-right"
+    },
+    {
+      "n": "user-round-shield"
+    },
+    {
+      "n": "save"
+    },
+    {
+      "n": "layers-minus"
+    },
+    {
+      "n": "file-up"
+    },
+    {
+      "n": "folder-up"
+    },
+    {
+      "n": "spline"
+    },
+    {
+      "n": "square-exclamation-point"
+    },
+    {
+      "n": "mic"
+    },
+    {
+      "n": "letter-spacing"
+    },
+    {
+      "n": "headphone-off"
+    },
+    {
+      "n": "engine"
+    },
+    {
+      "n": "case-lower"
+    },
+    {
+      "n": "case-sensitive"
+    },
+    {
+      "n": "case-upper"
+    },
+    {
+      "n": "save-all"
+    },
+    {
+      "n": "layout-arrow-right"
+    },
+    {
+      "n": "layout-grid-plus"
+    },
+    {
+      "n": "scan-eye"
+    },
+    {
+      "n": "cloud-upload"
+    },
+    {
+      "n": "rectangle-horizontal"
+    },
+    {
+      "n": "traffic-cone"
+    },
+    {
+      "n": "alarm-smoke"
+    },
+    {
+      "n": "globe-code"
+    },
+    {
+      "n": "hard-hat"
+    },
+    {
+      "n": "user-key"
+    },
+    {
+      "n": "user-round-key"
+    },
+    {
+      "n": "elevator"
+    },
+    {
+      "n": "square-play"
+    },
+    {
+      "n": "circle-arrow-left"
+    },
+    {
+      "n": "train-front"
+    },
+    {
+      "n": "monitor"
+    },
+    {
+      "n": "move-left"
+    },
+    {
+      "n": "arrow-left"
+    },
+    {
+      "n": "whole-word"
+    },
+    {
+      "n": "equal-not"
+    },
+    {
+      "n": "building-complex-plus"
+    },
+    {
+      "n": "user-round-clock"
+    },
+    {
+      "n": "archive-arrow-down"
+    },
+    {
+      "n": "wallet"
+    },
+    {
+      "n": "locate"
+    },
+    {
+      "n": "vibrate"
+    },
+    {
+      "n": "circle"
+    },
+    {
+      "n": "trailer"
+    },
+    {
+      "n": "helicopter"
+    },
+    {
+      "n": "file-sliders"
+    },
+    {
+      "n": "mail-pen"
+    },
+    {
+      "n": "car-battery"
+    },
+    {
+      "n": "bookmark"
+    },
+    {
+      "n": "shirt"
+    },
+    {
+      "n": "square-arrow-up-right"
+    },
+    {
+      "n": "map"
+    },
+    {
+      "n": "skip-back"
+    },
+    {
+      "n": "square-arrow-up-left"
+    },
+    {
+      "n": "square-arrow-up"
+    },
+    {
+      "n": "box"
+    },
+    {
+      "n": "square-arrow-up-exit"
+    },
+    {
+      "n": "cylinder"
+    },
+    {
+      "n": "cloud-sync"
+    },
+    {
+      "n": "clipboard"
+    },
+    {
+      "n": "circle-arrow-right"
+    },
+    {
+      "n": "database-cog"
+    },
+    {
+      "n": "rectangle-horizontal-plus"
+    },
+    {
+      "n": "scooter"
+    },
+    {
+      "n": "toggle-right"
+    },
+    {
+      "n": "half-note"
+    },
+    {
+      "n": "eighth-note"
+    },
+    {
+      "n": "copy"
+    },
+    {
+      "n": "moped"
+    },
+    {
+      "n": "bus"
+    },
+    {
+      "n": "ev-charger"
+    },
+    {
+      "n": "brush"
+    },
+    {
+      "n": "octagon-minus"
+    },
+    {
+      "n": "circle-arrow-down"
+    },
+    {
+      "n": "circle-chevron-right"
+    },
+    {
+      "n": "motorbike"
+    },
+    {
+      "n": "printer"
+    },
+    {
+      "n": "fullscreen"
+    },
+    {
+      "n": "tablet"
+    },
+    {
+      "n": "repeat"
+    },
+    {
+      "n": "clapperboard"
+    },
+    {
+      "n": "panel-top-close"
+    },
+    {
+      "n": "rectangle-vertical-arrow-down"
+    },
+    {
+      "n": "astroid"
+    },
+    {
+      "n": "monitor-up"
+    },
+    {
+      "n": "tractor"
+    },
+    {
+      "n": "smartphone"
+    },
+    {
+      "n": "shapes"
+    },
+    {
+      "n": "person-walking-stick"
+    },
+    {
+      "n": "hockey-stick"
+    },
+    {
+      "n": "scan-box"
+    },
+    {
+      "n": "ship-cargo"
+    },
+    {
+      "n": "folder-user"
+    },
+    {
+      "n": "house-cog"
+    },
+    {
+      "n": "metronome"
+    },
+    {
+      "n": "banknote-check"
+    },
+    {
+      "n": "mouse-pointer-2-off"
+    },
+    {
+      "n": "star-off"
+    },
+    {
+      "n": "signature"
+    },
+    {
+      "n": "belarusian-ruble"
+    },
+    {
+      "n": "lamp-desk"
+    },
+    {
+      "n": "square-arrow-down"
+    },
+    {
+      "n": "text-align-justify-start"
+    },
+    {
+      "n": "shield-minus"
+    },
+    {
+      "n": "radius"
+    },
+    {
+      "n": "circle-dashed-check"
+    },
+    {
+      "n": "megaphone"
+    },
+    {
+      "n": "recycle"
+    },
+    {
+      "n": "webhook"
+    },
+    {
+      "n": "circle-pause"
+    },
+    {
+      "n": "octagon-pause"
+    },
+    {
+      "n": "square-pause"
+    },
+    {
+      "n": "square-arrow-down-left"
+    },
+    {
+      "n": "square-arrow-down-right"
+    },
+    {
+      "n": "database-arrow-up"
+    },
+    {
+      "n": "server-crash"
+    },
+    {
+      "n": "decimals-arrow-right"
+    },
+    {
+      "n": "step-forward"
+    },
+    {
+      "n": "lens"
+    },
+    {
+      "n": "monitor-x"
+    },
+    {
+      "n": "circle-person-arms-spread"
+    },
+    {
+      "n": "arrow-right"
+    },
+    {
+      "n": "space"
+    },
+    {
+      "n": "step-back"
+    },
+    {
+      "n": "usb"
+    },
+    {
+      "n": "scaling"
+    },
+    {
+      "n": "folder-users"
+    },
+    {
+      "n": "square-dashed-bottom"
+    },
+    {
+      "n": "card-sim"
+    },
+    {
+      "n": "arrow-right-to-line"
+    },
+    {
+      "n": "rectangle-circle"
+    },
+    {
+      "n": "asterism"
+    },
+    {
+      "n": "truck"
+    },
+    {
+      "n": "layout-freeform"
+    },
+    {
+      "n": "log-out"
+    },
+    {
+      "n": "presentation"
+    },
+    {
+      "n": "phone-call"
+    },
+    {
+      "n": "telescope"
+    },
+    {
+      "n": "university"
+    },
+    {
+      "n": "gamepad-directional"
+    },
+    {
+      "n": "letter-i"
+    },
+    {
+      "n": "arrow-big-down-dash"
+    },
+    {
+      "n": "carets-from-axis-dashed-horizontal"
+    },
+    {
+      "n": "carets-from-axis-dashed-vertical"
+    },
+    {
+      "n": "carets-from-axis-horizontal"
+    },
+    {
+      "n": "carets-from-axis-vertical"
+    },
+    {
+      "n": "carets-to-axis-horizontal"
+    },
+    {
+      "n": "carets-to-axis-vertical"
+    },
+    {
+      "n": "pause"
+    },
+    {
+      "n": "flag"
+    },
+    {
+      "n": "calendar-check"
+    },
+    {
+      "n": "cloud-backup"
+    },
+    {
+      "n": "monitor-stop"
+    },
+    {
+      "n": "paperclip"
+    },
+    {
+      "n": "wifi-cog"
+    },
+    {
+      "n": "alarm-clock-minus"
+    },
+    {
+      "n": "message-circle-dashed-check"
+    },
+    {
+      "n": "image"
+    },
+    {
+      "n": "square-sparkles"
+    },
+    {
+      "n": "file-play"
+    },
+    {
+      "n": "share"
+    },
+    {
+      "n": "robot-vacuum"
+    },
+    {
+      "n": "shopping-bag"
+    },
+    {
+      "n": "folder-down"
+    },
+    {
+      "n": "folder-input"
+    },
+    {
+      "n": "folder-output"
+    },
+    {
+      "n": "image-up"
+    },
+    {
+      "n": "square-dashed-top-solid"
+    },
+    {
+      "n": "monitor-cog"
+    },
+    {
+      "n": "chevron-last"
+    },
+    {
+      "n": "users"
+    },
+    {
+      "n": "gap-vertical"
+    },
+    {
+      "n": "cap"
+    },
+    {
+      "n": "rewind"
+    },
+    {
+      "n": "files"
+    },
+    {
+      "n": "log-in"
+    },
+    {
+      "n": "circle-fading-arrow-up"
+    },
+    {
+      "n": "paint-gun"
+    },
+    {
+      "n": "square-arrow-up-right-exit"
+    },
+    {
+      "n": "monitor-speaker"
+    },
+    {
+      "n": "eclipse"
+    },
+    {
+      "n": "message-square-diff"
+    },
+    {
+      "n": "pyramid"
+    },
+    {
+      "n": "square-arrow-right"
+    },
+    {
+      "n": "closed-caption"
+    },
+    {
+      "n": "hd"
+    },
+    {
+      "n": "arrow-big-down"
+    },
+    {
+      "n": "arrow-down-z-a"
+    },
+    {
+      "n": "arrow-up-z-a"
+    },
+    {
+      "n": "camcorder"
+    },
+    {
+      "n": "letters"
+    },
+    {
+      "n": "bridge"
+    },
+    {
+      "n": "monitor-pause"
+    },
+    {
+      "n": "monitor-play"
+    },
+    {
+      "n": "columns-2"
+    },
+    {
+      "n": "circle-arrow-up-left-exit"
+    },
+    {
+      "n": "tool-case"
+    },
+    {
+      "n": "notepad-text"
+    },
+    {
+      "n": "shopping-cart"
+    },
+    {
+      "n": "section"
+    },
+    {
+      "n": "wallet-cards"
+    },
+    {
+      "n": "rugby-ball"
+    },
+    {
+      "n": "chart-bar-increasing"
+    },
+    {
+      "n": "chart-column-increasing"
+    },
+    {
+      "n": "chart-no-axes-column-increasing"
+    },
+    {
+      "n": "chart-no-axes-combined"
+    },
+    {
+      "n": "file-chart-column-increasing"
+    },
+    {
+      "n": "trending-up"
+    },
+    {
+      "n": "file-badge"
+    },
+    {
+      "n": "repeat-2"
+    },
+    {
+      "n": "newspaper"
+    },
+    {
+      "n": "network"
+    },
+    {
+      "n": "pilcrow"
+    },
+    {
+      "n": "square-pilcrow"
+    },
+    {
+      "n": "calendar-arrow-left"
+    },
+    {
+      "n": "package-plus"
+    },
+    {
+      "n": "list-video"
+    },
+    {
+      "n": "lambda"
+    },
+    {
+      "n": "mail-send"
+    },
+    {
+      "n": "cloud-exclamation-point"
+    },
+    {
+      "n": "brackets"
+    },
+    {
+      "n": "orbit"
+    },
+    {
+      "n": "tower-control"
+    },
+    {
+      "n": "pen"
+    },
+    {
+      "n": "file-image"
+    },
+    {
+      "n": "mail-plus"
+    },
+    {
+      "n": "qr-code"
+    },
+    {
+      "n": "club"
+    },
+    {
+      "n": "message-circle-reply"
+    },
+    {
+      "n": "message-square-reply"
+    },
+    {
+      "n": "eye"
+    },
+    {
+      "n": "film"
+    },
+    {
+      "n": "messages-square"
+    },
+    {
+      "n": "file-symlink"
+    },
+    {
+      "n": "folder-symlink"
+    },
+    {
+      "n": "arrow-up"
+    },
+    {
+      "n": "circle-fading-play"
+    },
+    {
+      "n": "vector-polygon"
+    },
+    {
+      "n": "panel-right"
+    },
+    {
+      "n": "square-bookmark"
+    },
+    {
+      "n": "between-horizontal-start"
+    },
+    {
+      "n": "fast-forward"
+    },
+    {
+      "n": "file-signal"
+    },
+    {
+      "n": "scan-square"
+    },
+    {
+      "n": "between-horizontal-end"
+    },
+    {
+      "n": "briefcase"
+    },
+    {
+      "n": "user-round-group"
+    },
+    {
+      "n": "book"
+    },
+    {
+      "n": "git-pull-request-draft"
+    },
+    {
+      "n": "notebook"
+    },
+    {
+      "n": "video"
+    },
+    {
+      "n": "wrench"
+    },
+    {
+      "n": "disc-2"
+    },
+    {
+      "n": "disc-3"
+    },
+    {
+      "n": "cuboid"
+    },
+    {
+      "n": "circle-pound-sterling"
+    },
+    {
+      "n": "headset"
+    },
+    {
+      "n": "columns-3"
+    },
+    {
+      "n": "volume"
+    },
+    {
+      "n": "columns-4"
+    },
+    {
+      "n": "calendar-1"
+    },
+    {
+      "n": "lamp"
+    },
+    {
+      "n": "scan-qr-code"
+    },
+    {
+      "n": "server-nas"
+    },
+    {
+      "n": "vector-square"
+    },
+    {
+      "n": "flashlight"
+    },
+    {
+      "n": "clipboard-minus"
+    },
+    {
+      "n": "clipboard-plus"
+    },
+    {
+      "n": "square-arrow-left-enter"
+    },
+    {
+      "n": "grip"
+    },
+    {
+      "n": "baseline"
+    },
+    {
+      "n": "hand-coins"
+    },
+    {
+      "n": "line-squiggle"
+    },
+    {
+      "n": "webcam"
+    },
+    {
+      "n": "pencil"
+    },
+    {
+      "n": "rows-3"
+    },
+    {
+      "n": "rows-4"
+    },
+    {
+      "n": "rows-2"
+    },
+    {
+      "n": "square-x"
+    },
+    {
+      "n": "focus"
+    },
+    {
+      "n": "crop"
+    },
+    {
+      "n": "cassette-tape"
+    },
+    {
+      "n": "layers"
+    },
+    {
+      "n": "scan-text"
+    },
+    {
+      "n": "route-off"
+    },
+    {
+      "n": "sunrise"
+    },
+    {
+      "n": "forklift"
+    },
+    {
+      "n": "ban"
+    },
+    {
+      "n": "shield-half"
+    },
+    {
+      "n": "file-music"
+    },
+    {
+      "n": "cloud-cog"
+    },
+    {
+      "n": "door-open"
+    },
+    {
+      "n": "external-link"
+    },
+    {
+      "n": "drum"
+    },
+    {
+      "n": "calendar-days"
+    },
+    {
+      "n": "ellipse"
+    },
+    {
+      "n": "line-dot-left-horizontal"
+    },
+    {
+      "n": "land-plot"
+    },
+    {
+      "n": "guitar"
+    },
+    {
+      "n": "cloud-check"
+    },
+    {
+      "n": "door-closed-cog"
+    },
+    {
+      "n": "archive"
+    },
+    {
+      "n": "timeline"
+    },
+    {
+      "n": "panel-left"
+    },
+    {
+      "n": "text-search"
+    },
+    {
+      "n": "merge"
+    },
+    {
+      "n": "star-plus"
+    },
+    {
+      "n": "diamond"
+    },
+    {
+      "n": "rotate-ccw-square"
+    },
+    {
+      "n": "rotate-cw-square"
+    },
+    {
+      "n": "basketball"
+    },
+    {
+      "n": "logs"
+    },
+    {
+      "n": "hand-helping"
+    },
+    {
+      "n": "persons-holding-hands"
+    },
+    {
+      "n": "square-arrow-right-exit"
+    },
+    {
+      "n": "van"
+    },
+    {
+      "n": "clock-arrow-left"
+    },
+    {
+      "n": "wifi-sync"
+    },
+    {
+      "n": "dock"
+    },
+    {
+      "n": "ice-cream-cone"
+    },
+    {
+      "n": "squares-exclude"
+    },
+    {
+      "n": "scan-search"
+    },
+    {
+      "n": "square-arrow-down-exit"
+    },
+    {
+      "n": "option"
+    },
+    {
+      "n": "copy-x"
+    },
+    {
+      "n": "x-line-top"
+    },
+    {
+      "n": "boom-box"
+    },
+    {
+      "n": "squares-intersect"
+    },
+    {
+      "n": "siren"
+    },
+    {
+      "n": "medal"
+    },
+    {
+      "n": "archive-x"
+    },
+    {
+      "n": "file-minus"
+    },
+    {
+      "n": "pin-off"
+    },
+    {
+      "n": "shopping-basket"
+    },
+    {
+      "n": "app-window-mac"
+    },
+    {
+      "n": "panels-left-bottom"
+    },
+    {
+      "n": "user-round-arrow-left"
+    },
+    {
+      "n": "file-archive"
+    },
+    {
+      "n": "piggy-bank"
+    },
+    {
+      "n": "flag-triangle-left"
+    },
+    {
+      "n": "flag-triangle-right"
+    },
+    {
+      "n": "vault"
+    },
+    {
+      "n": "hard-drive"
+    },
+    {
+      "n": "earth-lock"
+    },
+    {
+      "n": "cone"
+    },
+    {
+      "n": "arrow-down"
+    },
+    {
+      "n": "sunset"
+    },
+    {
+      "n": "zodiac-capricorn"
+    },
+    {
+      "n": "underline"
+    },
+    {
+      "n": "plug-zap"
+    },
+    {
+      "n": "scan"
+    },
+    {
+      "n": "circle-star"
+    },
+    {
+      "n": "square-star"
+    },
+    {
+      "n": "slash"
+    },
+    {
+      "n": "ellipsis-vertical"
+    },
+    {
+      "n": "panel-bottom"
+    },
+    {
+      "n": "monitor-check"
+    },
+    {
+      "n": "tally-5"
+    },
+    {
+      "n": "git-merge-conflict"
+    },
+    {
+      "n": "square-square"
+    },
+    {
+      "n": "panels-right-bottom"
+    },
+    {
+      "n": "circle-letter-d"
+    },
+    {
+      "n": "square-letter-d"
+    },
+    {
+      "n": "receipt"
+    },
+    {
+      "n": "hdmi-port"
+    },
+    {
+      "n": "wallpaper"
+    },
+    {
+      "n": "text-initial"
+    },
+    {
+      "n": "hand-fist"
+    },
+    {
+      "n": "square-dashed-x"
+    },
+    {
+      "n": "settings-2"
+    },
+    {
+      "n": "list-sort-ascending"
+    },
+    {
+      "n": "list-sort-descending"
+    },
+    {
+      "n": "keyboard-music"
+    },
+    {
+      "n": "message-circle-dashed"
+    },
+    {
+      "n": "message-square-dashed"
+    },
+    {
+      "n": "list-start"
+    },
+    {
+      "n": "monitor-down"
+    },
+    {
+      "n": "users-collaboration"
+    },
+    {
+      "n": "users-round-collaboration"
+    },
+    {
+      "n": "list-restart"
+    },
+    {
+      "n": "signal"
+    },
+    {
+      "n": "banknote-arrow-up"
+    },
+    {
+      "n": "ice-cream-bowl"
+    },
+    {
+      "n": "file-volume"
+    },
+    {
+      "n": "school"
+    },
+    {
+      "n": "folder-archive"
+    },
+    {
+      "n": "calendar-range"
+    },
+    {
+      "n": "user-star"
+    },
+    {
+      "n": "sticky-note"
+    },
+    {
+      "n": "type"
+    },
+    {
+      "n": "minimize"
+    },
+    {
+      "n": "warehouse"
+    },
+    {
+      "n": "circle-letter-s"
+    },
+    {
+      "n": "square-letter-s"
+    },
+    {
+      "n": "letter-s"
+    },
+    {
+      "n": "graduation-cap"
+    },
+    {
+      "n": "list-x-corner"
+    },
+    {
+      "n": "badge"
+    },
+    {
+      "n": "screwdriver"
+    },
+    {
+      "n": "skip-forward"
+    },
+    {
+      "n": "lock-open"
+    },
+    {
+      "n": "scissors-line-dashed"
+    },
+    {
+      "n": "message-square-quote"
+    },
+    {
+      "n": "text-quote"
+    },
+    {
+      "n": "toggle-left"
+    },
+    {
+      "n": "server"
+    },
+    {
+      "n": "stethoscope"
+    },
+    {
+      "n": "asterisk"
+    },
+    {
+      "n": "container"
+    },
+    {
+      "n": "watch"
+    },
+    {
+      "n": "square-arrow-down-enter"
+    },
+    {
+      "n": "gallery-horizontal-end"
+    },
+    {
+      "n": "gallery-vertical-end"
+    },
+    {
+      "n": "layers-plus"
+    },
+    {
+      "n": "chevrons-up"
+    },
+    {
+      "n": "redo"
+    },
+    {
+      "n": "undo"
+    },
+    {
+      "n": "compass"
+    },
+    {
+      "n": "calendar-sync"
+    },
+    {
+      "n": "martini"
+    },
+    {
+      "n": "diameter"
+    },
+    {
+      "n": "shield-ellipsis"
+    },
+    {
+      "n": "tags"
+    },
+    {
+      "n": "boxes"
+    },
+    {
+      "n": "wifi"
+    },
+    {
+      "n": "equal-approximately"
+    },
+    {
+      "n": "mail-open"
+    },
+    {
+      "n": "line-dot-top-vertical"
+    },
+    {
+      "n": "calendar-arrow-right"
+    },
+    {
+      "n": "ticket-percent"
+    },
+    {
+      "n": "ticket-plus"
+    },
+    {
+      "n": "ticket-check"
+    },
+    {
+      "n": "circle-fading-plus"
+    },
+    {
+      "n": "steering-wheel"
+    },
+    {
+      "n": "utility-pole"
+    },
+    {
+      "n": "award"
+    },
+    {
+      "n": "chart-no-axes-gantt"
+    },
+    {
+      "n": "align-horizontal-distribute-center"
+    },
+    {
+      "n": "align-vertical-distribute-center"
+    },
+    {
+      "n": "circle-letter-n"
+    },
+    {
+      "n": "letter-n"
+    },
+    {
+      "n": "square-letter-n"
+    },
+    {
+      "n": "list-clock"
+    },
+    {
+      "n": "alarm-clock"
+    },
+    {
+      "n": "git-commit-horizontal"
+    },
+    {
+      "n": "git-commit-vertical"
+    },
+    {
+      "n": "house-plus-center"
+    },
+    {
+      "n": "redo-dot"
+    },
+    {
+      "n": "trophy"
+    },
+    {
+      "n": "shopping-cart-plus"
+    },
+    {
+      "n": "backpack"
+    },
+    {
+      "n": "circle-chevrons-down"
+    },
+    {
+      "n": "calendars"
+    },
+    {
+      "n": "circle-chevrons-left"
+    },
+    {
+      "n": "square-chevron-up"
+    },
+    {
+      "n": "file-spreadsheet"
+    },
+    {
+      "n": "baggage-claim"
+    },
+    {
+      "n": "line-dot-right-horizontal"
+    },
+    {
+      "n": "plane"
+    },
+    {
+      "n": "map-pinned"
+    },
+    {
+      "n": "circle-minus"
+    },
+    {
+      "n": "concierge-bell"
+    },
+    {
+      "n": "luggage"
+    },
+    {
+      "n": "ticket"
+    },
+    {
+      "n": "circle-power"
+    },
+    {
+      "n": "square-power"
+    },
+    {
+      "n": "message-circle"
+    },
+    {
+      "n": "message-square"
+    },
+    {
+      "n": "square-round-corner"
+    },
+    {
+      "n": "pencil-line"
+    },
+    {
+      "n": "pen-off"
+    },
+    {
+      "n": "pencil-off"
+    },
+    {
+      "n": "smartphone-charging"
+    },
+    {
+      "n": "circle-letter-q"
+    },
+    {
+      "n": "letter-q"
+    },
+    {
+      "n": "square-letter-q"
+    },
+    {
+      "n": "file-scan"
+    },
+    {
+      "n": "arrow-big-up"
+    },
+    {
+      "n": "arrow-big-left-dash"
+    },
+    {
+      "n": "arrow-big-right-dash"
+    },
+    {
+      "n": "chevrons-left"
+    },
+    {
+      "n": "chevrons-right"
+    },
+    {
+      "n": "blocks"
+    },
+    {
+      "n": "ear"
+    },
+    {
+      "n": "carets-to-axis-dashed-horizontal"
+    },
+    {
+      "n": "carets-to-axis-dashed-vertical"
+    },
+    {
+      "n": "square-axis-dashed-horizontal"
+    },
+    {
+      "n": "square-axis-dashed-vertical"
+    },
+    {
+      "n": "text-align-center"
+    },
+    {
+      "n": "text-align-end"
+    },
+    {
+      "n": "chevron-down"
+    },
+    {
+      "n": "group"
+    },
+    {
+      "n": "command"
+    },
+    {
+      "n": "combine"
+    },
+    {
+      "n": "circle-letter-h"
+    },
+    {
+      "n": "square-letter-h"
+    },
+    {
+      "n": "letter-d"
+    },
+    {
+      "n": "can"
+    },
+    {
+      "n": "chart-gantt"
+    },
+    {
+      "n": "circle-x"
+    },
+    {
+      "n": "earbuds-off"
+    },
+    {
+      "n": "scroll"
+    },
+    {
+      "n": "earbuds"
+    },
+    {
+      "n": "letter-h"
+    },
+    {
+      "n": "square-chart-gantt"
+    },
+    {
+      "n": "messages-circle"
+    },
+    {
+      "n": "briefcase-conveyor-belt"
+    },
+    {
+      "n": "text-align-justify-center"
+    },
+    {
+      "n": "power"
+    },
+    {
+      "n": "grid-lines-horizontal"
+    },
+    {
+      "n": "hotel"
+    },
+    {
+      "n": "moon"
+    },
+    {
+      "n": "antenna"
+    },
+    {
+      "n": "rotate-ccw"
+    },
+    {
+      "n": "tv"
+    },
+    {
+      "n": "radar"
+    },
+    {
+      "n": "spotlight"
+    },
+    {
+      "n": "blend"
+    },
+    {
+      "n": "mouse"
+    },
+    {
+      "n": "construction"
+    },
+    {
+      "n": "mails"
+    },
+    {
+      "n": "square-chevrons-left"
+    },
+    {
+      "n": "cloud-download"
+    },
+    {
+      "n": "circle-letter-v"
+    },
+    {
+      "n": "letter-v"
+    },
+    {
+      "n": "square-letter-v"
+    },
+    {
+      "n": "radio"
+    },
+    {
+      "n": "file-text"
+    },
+    {
+      "n": "notepad-text-dashed"
+    },
+    {
+      "n": "biohazard"
+    },
+    {
+      "n": "message-circle-exclamation-point"
+    },
+    {
+      "n": "message-square-exclamation-point"
+    },
+    {
+      "n": "bitcoin"
+    },
+    {
+      "n": "house-plug"
+    },
+    {
+      "n": "truck-electric"
+    },
+    {
+      "n": "arrow-up-from-line"
+    },
+    {
+      "n": "sun-moon"
+    },
+    {
+      "n": "beef"
+    },
+    {
+      "n": "mic-vocal"
+    },
+    {
+      "n": "dot"
+    },
+    {
+      "n": "sigma"
+    },
+    {
+      "n": "square-sigma"
+    },
+    {
+      "n": "paper-bag"
+    },
+    {
+      "n": "bell-minus"
+    },
+    {
+      "n": "bell-plus"
+    },
+    {
+      "n": "cloud-moon"
+    },
+    {
+      "n": "megaphone-off"
+    },
+    {
+      "n": "heart-handshake"
+    },
+    {
+      "n": "gap-horizontal"
+    },
+    {
+      "n": "stone"
+    },
+    {
+      "n": "castle"
+    },
+    {
+      "n": "hot-air-balloon"
+    },
+    {
+      "n": "sticky-notes"
+    },
+    {
+      "n": "line-style"
+    },
+    {
+      "n": "save-pen"
+    },
+    {
+      "n": "robot-arm"
+    },
+    {
+      "n": "clipboard-clock"
+    },
+    {
+      "n": "speaker"
+    },
+    {
+      "n": "cast"
+    },
+    {
+      "n": "can-soda"
+    },
+    {
+      "n": "table-properties"
+    },
+    {
+      "n": "circle-letter-e"
+    },
+    {
+      "n": "letter-e"
+    },
+    {
+      "n": "square-letter-e"
+    },
+    {
+      "n": "undo-2"
+    },
+    {
+      "n": "circle-letter-a"
+    },
+    {
+      "n": "square-letter-a"
+    },
+    {
+      "n": "bell-electric"
+    },
+    {
+      "n": "shopping-cart-minus"
+    },
+    {
+      "n": "tv-minimal-play"
+    },
+    {
+      "n": "list-checks"
+    },
+    {
+      "n": "user-group"
+    },
+    {
+      "n": "battery"
+    },
+    {
+      "n": "boxes-linked"
+    },
+    {
+      "n": "cross"
+    },
+    {
+      "n": "image-sparkles"
+    },
+    {
+      "n": "factory"
+    },
+    {
+      "n": "book-user"
+    },
+    {
+      "n": "cooking-pot"
+    },
+    {
+      "n": "zodiac-sagittarius"
+    },
+    {
+      "n": "chevrons-down"
+    },
+    {
+      "n": "egg-fried"
+    },
+    {
+      "n": "drama"
+    },
+    {
+      "n": "square-dashed-kanban"
+    },
+    {
+      "n": "germ"
+    },
+    {
+      "n": "tickets"
+    },
+    {
+      "n": "panel-top"
+    },
+    {
+      "n": "house-arrow-right"
+    },
+    {
+      "n": "zodiac-cancer"
+    },
+    {
+      "n": "shield-lock"
+    },
+    {
+      "n": "scan-barcode"
+    },
+    {
+      "n": "scan-line"
+    },
+    {
+      "n": "database-arrow-down"
+    },
+    {
+      "n": "life-buoy"
+    },
+    {
+      "n": "tablet-smartphone"
+    },
+    {
+      "n": "barcode"
+    },
+    {
+      "n": "warehouse-waves"
+    },
+    {
+      "n": "expand"
+    },
+    {
+      "n": "square-chevrons-up"
+    },
+    {
+      "n": "heart"
+    },
+    {
+      "n": "file-text-sparkles"
+    },
+    {
+      "n": "rotate-cw-fading-clock"
+    },
+    {
+      "n": "badge-dollar-sign"
+    },
+    {
+      "n": "badge-indian-rupee"
+    },
+    {
+      "n": "badge-swiss-franc"
+    },
+    {
+      "n": "badge-cent"
+    },
+    {
+      "n": "house-heart"
+    },
+    {
+      "n": "badge-pound-sterling"
+    },
+    {
+      "n": "spade"
+    },
+    {
+      "n": "sheet"
+    },
+    {
+      "n": "timer"
+    },
+    {
+      "n": "layers-2"
+    },
+    {
+      "n": "crown"
+    },
+    {
+      "n": "face-slightly-smiling"
+    },
+    {
+      "n": "message-circle-heart"
+    },
+    {
+      "n": "message-square-heart"
+    },
+    {
+      "n": "target"
+    },
+    {
+      "n": "bandage"
+    },
+    {
+      "n": "mail-clock"
+    },
+    {
+      "n": "list-ordered"
+    },
+    {
+      "n": "calendar"
+    },
+    {
+      "n": "square-kanban"
+    },
+    {
+      "n": "square-chevrons-down"
+    },
+    {
+      "n": "letter-a"
+    },
+    {
+      "n": "bug-x"
+    },
+    {
+      "n": "star-minus"
+    },
+    {
+      "n": "solar-panel"
+    },
+    {
+      "n": "mouth"
+    },
+    {
+      "n": "braces"
+    },
+    {
+      "n": "squirrel"
+    },
+    {
+      "n": "table"
+    },
+    {
+      "n": "person-wheelchair-mobility"
+    },
+    {
+      "n": "send-to-back"
+    },
+    {
+      "n": "sun"
+    },
+    {
+      "n": "paw-print"
+    },
+    {
+      "n": "git-pull-request"
+    },
+    {
+      "n": "table-cells-merge"
+    },
+    {
+      "n": "table-cells-split"
+    },
+    {
+      "n": "screw"
+    },
+    {
+      "n": "a-arrow-up"
+    },
+    {
+      "n": "pill"
+    },
+    {
+      "n": "decimals-arrow-left"
+    },
+    {
+      "n": "thumbs-up"
+    },
+    {
+      "n": "stairs-arrow-up-right"
+    },
+    {
+      "n": "id-card-lanyard"
+    },
+    {
+      "n": "signpost"
+    },
+    {
+      "n": "hand-truck"
+    },
+    {
+      "n": "tic-tac-toe"
+    },
+    {
+      "n": "shuffle"
+    },
+    {
+      "n": "file-exclamation-point"
+    },
+    {
+      "n": "folder-tree"
+    },
+    {
+      "n": "list-tree"
+    },
+    {
+      "n": "person"
+    },
+    {
+      "n": "book-open-check"
+    },
+    {
+      "n": "maximize"
+    },
+    {
+      "n": "mic-signal"
+    },
+    {
+      "n": "nut"
+    },
+    {
+      "n": "circle-divide"
+    },
+    {
+      "n": "square-divide"
+    },
+    {
+      "n": "square-equal"
+    },
+    {
+      "n": "circle-letter-r"
+    },
+    {
+      "n": "letter-r"
+    },
+    {
+      "n": "square-letter-r"
+    },
+    {
+      "n": "globe-lock"
+    },
+    {
+      "n": "kanban"
+    },
+    {
+      "n": "squares-unite"
+    },
+    {
+      "n": "handbag"
+    },
+    {
+      "n": "cat"
+    },
+    {
+      "n": "list-music"
+    },
+    {
+      "n": "clef-alto"
+    },
+    {
+      "n": "clef-bass"
+    },
+    {
+      "n": "dam"
+    },
+    {
+      "n": "tally-3"
+    },
+    {
+      "n": "ham"
+    },
+    {
+      "n": "kayak"
+    },
+    {
+      "n": "gift"
+    },
+    {
+      "n": "weight-tilde"
+    },
+    {
+      "n": "fishing-hook"
+    },
+    {
+      "n": "camera"
+    },
+    {
+      "n": "monitor-off"
+    },
+    {
+      "n": "map-pin"
+    },
+    {
+      "n": "shield"
+    },
+    {
+      "n": "strikethrough"
+    },
+    {
+      "n": "arrow-down-to-dot"
+    },
+    {
+      "n": "badge-russian-ruble"
+    },
+    {
+      "n": "tag"
+    },
+    {
+      "n": "brick-wall-shield"
+    },
+    {
+      "n": "italic"
+    },
+    {
+      "n": "cog"
+    },
+    {
+      "n": "route"
+    },
+    {
+      "n": "drumstick"
+    },
+    {
+      "n": "folder-kanban"
+    },
+    {
+      "n": "scale"
+    },
+    {
+      "n": "magnet"
+    },
+    {
+      "n": "banana"
+    },
+    {
+      "n": "cherry"
+    },
+    {
+      "n": "radiation"
+    },
+    {
+      "n": "arrow-up-from-dot"
+    },
+    {
+      "n": "siren-off"
+    },
+    {
+      "n": "circle-slash"
+    },
+    {
+      "n": "circle-off"
+    },
+    {
+      "n": "file-type"
+    },
+    {
+      "n": "a-large-small"
+    },
+    {
+      "n": "package-arrow-bend-up-left"
+    },
+    {
+      "n": "circle-gauge"
+    },
+    {
+      "n": "cloud"
+    },
+    {
+      "n": "calendar-heart"
+    },
+    {
+      "n": "calendar-plus"
+    },
+    {
+      "n": "chef-hat"
+    },
+    {
+      "n": "circle-chevrons-right"
+    },
+    {
+      "n": "fish"
+    },
+    {
+      "n": "triangle-right"
+    },
+    {
+      "n": "store"
+    },
+    {
+      "n": "mail-check"
+    },
+    {
+      "n": "gauge"
+    },
+    {
+      "n": "bot"
+    },
+    {
+      "n": "margin-left"
+    },
+    {
+      "n": "square-padding-left"
+    },
+    {
+      "n": "handle-bottom-right"
+    },
+    {
+      "n": "circle-fading-check"
+    },
+    {
+      "n": "layout-list"
+    },
+    {
+      "n": "cupcake"
+    },
+    {
+      "n": "sticker"
+    },
+    {
+      "n": "book-check"
+    },
+    {
+      "n": "door-closed"
+    },
+    {
+      "n": "calendar-rss"
+    },
+    {
+      "n": "contrast"
+    },
+    {
+      "n": "lightbulb"
+    },
+    {
+      "n": "ampersand"
+    },
+    {
+      "n": "repeat-1"
+    },
+    {
+      "n": "soup"
+    },
+    {
+      "n": "mouse-pointer-ban"
+    },
+    {
+      "n": "tree-deciduous"
+    },
+    {
+      "n": "tree-pine"
+    },
+    {
+      "n": "sticky-note-off"
+    },
+    {
+      "n": "volume-off"
+    },
+    {
+      "n": "plane-landing"
+    },
+    {
+      "n": "credit-card"
+    },
+    {
+      "n": "palette"
+    },
+    {
+      "n": "grid-lines"
+    },
+    {
+      "n": "pointer"
+    },
+    {
+      "n": "folder-open"
+    },
+    {
+      "n": "badge-euro"
+    },
+    {
+      "n": "badge-japanese-yen"
+    },
+    {
+      "n": "zodiac-pisces"
+    },
+    {
+      "n": "bluetooth"
+    },
+    {
+      "n": "circle-plus"
+    },
+    {
+      "n": "separator-horizontal"
+    },
+    {
+      "n": "separator-vertical"
+    },
+    {
+      "n": "square-kanban-plus"
+    },
+    {
+      "n": "satellite-dish"
+    },
+    {
+      "n": "plane-takeoff"
+    },
+    {
+      "n": "sun-medium"
+    },
+    {
+      "n": "switch-camera"
+    },
+    {
+      "n": "square-chevrons-right"
+    },
+    {
+      "n": "folder-closed"
+    },
+    {
+      "n": "microscope"
+    },
+    {
+      "n": "cable"
+    },
+    {
+      "n": "gamepad"
+    },
+    {
+      "n": "grid-3x3-off"
+    },
+    {
+      "n": "croissant"
+    },
+    {
+      "n": "egg"
+    },
+    {
+      "n": "printer-3d"
+    },
+    {
+      "n": "train-front-tunnel"
+    },
+    {
+      "n": "file-user"
+    },
+    {
+      "n": "square-letter-c"
+    },
+    {
+      "n": "wind-arrow-up"
+    },
+    {
+      "n": "message-square-plus"
+    },
+    {
+      "n": "sun-snow"
+    },
+    {
+      "n": "align-horizontal-space-between"
+    },
+    {
+      "n": "clock-exclamation-point"
+    },
+    {
+      "n": "ampersands"
+    },
+    {
+      "n": "folder-sync"
+    },
+    {
+      "n": "candy"
+    },
+    {
+      "n": "balcony"
+    },
+    {
+      "n": "app-window-mac-x"
+    },
+    {
+      "n": "circle-letter-f"
+    },
+    {
+      "n": "letter-f"
+    },
+    {
+      "n": "square-letter-f"
+    },
+    {
+      "n": "pencil-sparkles"
+    },
+    {
+      "n": "book-type"
+    },
+    {
+      "n": "square-arrow-up-right-enter"
+    },
+    {
+      "n": "pc-case"
+    },
+    {
+      "n": "git-fork"
+    },
+    {
+      "n": "git-merge"
+    },
+    {
+      "n": "hand-platter"
+    },
+    {
+      "n": "popsicle"
+    },
+    {
+      "n": "monitor-smartphone"
+    },
+    {
+      "n": "spline-pointer"
+    },
+    {
+      "n": "text-align-justify-end"
+    },
+    {
+      "n": "rocket"
+    },
+    {
+      "n": "circle-chevrons-up"
+    },
+    {
+      "n": "square-dashed-mouse-pointer"
+    },
+    {
+      "n": "square-mouse-pointer"
+    },
+    {
+      "n": "square-scissors"
+    },
+    {
+      "n": "ungroup"
+    },
+    {
+      "n": "arrow-up-down"
+    },
+    {
+      "n": "fence"
+    },
+    {
+      "n": "rss"
+    },
+    {
+      "n": "briefcase-plus"
+    },
+    {
+      "n": "images"
+    },
+    {
+      "n": "circle-letter-p"
+    },
+    {
+      "n": "letter-c"
+    },
+    {
+      "n": "letter-p"
+    },
+    {
+      "n": "videotape"
+    },
+    {
+      "n": "square-function"
+    },
+    {
+      "n": "circle-letter-c"
+    },
+    {
+      "n": "circle-letter-t"
+    },
+    {
+      "n": "square-letter-t"
+    },
+    {
+      "n": "ghost"
+    },
+    {
+      "n": "book-bookmark"
+    },
+    {
+      "n": "building-complex"
+    },
+    {
+      "n": "bug"
+    },
+    {
+      "n": "user-plus"
+    },
+    {
+      "n": "user-round-plus"
+    },
+    {
+      "n": "summary"
+    },
+    {
+      "n": "square-text-align-bottom-center"
+    },
+    {
+      "n": "square-text-align-bottom-left"
+    },
+    {
+      "n": "square-text-align-bottom-right"
+    },
+    {
+      "n": "square-text-align-middle-center"
+    },
+    {
+      "n": "square-text-align-middle-left"
+    },
+    {
+      "n": "square-text-align-middle-right"
+    },
+    {
+      "n": "square-text-align-top-center"
+    },
+    {
+      "n": "square-text-align-top-left"
+    },
+    {
+      "n": "square-text-align-top-right"
+    },
+    {
+      "n": "drill"
+    },
+    {
+      "n": "whistle"
+    },
+    {
+      "n": "router"
+    },
+    {
+      "n": "letter-t"
+    },
+    {
+      "n": "puzzle"
+    },
+    {
+      "n": "alarm-clock-off"
+    },
+    {
+      "n": "zap"
+    },
+    {
+      "n": "zodiac-virgo"
+    },
+    {
+      "n": "book-a"
+    },
+    {
+      "n": "quote"
+    },
+    {
+      "n": "aperture"
+    },
+    {
+      "n": "square-bottom-dashed-scissors"
+    },
+    {
+      "n": "drafting-compass"
+    },
+    {
+      "n": "plus"
+    },
+    {
+      "n": "text-pen"
+    },
+    {
+      "n": "rectangle-goggles"
+    },
+    {
+      "n": "bottle-wine"
+    },
+    {
+      "n": "clef-treble"
+    },
+    {
+      "n": "arrow-left-right"
+    },
+    {
+      "n": "arrow-right-left"
+    },
+    {
+      "n": "chevron-up"
+    },
+    {
+      "n": "utensils"
+    },
+    {
+      "n": "podium"
+    },
+    {
+      "n": "book-heart"
+    },
+    {
+      "n": "grid-lines-vertical"
+    },
+    {
+      "n": "file-stack"
+    },
+    {
+      "n": "stretch-horizontal"
+    },
+    {
+      "n": "stretch-vertical"
+    },
+    {
+      "n": "package"
+    },
+    {
+      "n": "hourglass"
+    },
+    {
+      "n": "a-arrow-down"
+    },
+    {
+      "n": "panda"
+    },
+    {
+      "n": "person-cycling"
+    },
+    {
+      "n": "badge-turkish-lira"
+    },
+    {
+      "n": "layer-arrow-down"
+    },
+    {
+      "n": "beaker"
+    },
+    {
+      "n": "zoom-in"
+    },
+    {
+      "n": "gallery-thumbnails"
+    },
+    {
+      "n": "align-horizontal-space-around"
+    },
+    {
+      "n": "align-vertical-space-around"
+    },
+    {
+      "n": "align-vertical-space-between"
+    },
+    {
+      "n": "loader"
+    },
+    {
+      "n": "tickets-plane"
+    },
+    {
+      "n": "monitor-dot"
+    },
+    {
+      "n": "square-letter-p"
+    },
+    {
+      "n": "pizza"
+    },
+    {
+      "n": "pickaxe"
+    },
+    {
+      "n": "list-end"
+    },
+    {
+      "n": "list-plus"
+    },
+    {
+      "n": "bell-off"
+    },
+    {
+      "n": "database"
+    },
+    {
+      "n": "folder-code"
+    },
+    {
+      "n": "beer"
+    },
+    {
+      "n": "rectangle-ellipsis"
+    },
+    {
+      "n": "audio-lines"
+    },
+    {
+      "n": "audio-waveform"
+    },
+    {
+      "n": "zodiac-ophiuchus"
+    },
+    {
+      "n": "brain"
+    },
+    {
+      "n": "equal"
+    },
+    {
+      "n": "align-vertical-justify-center"
+    },
+    {
+      "n": "align-vertical-justify-end"
+    },
+    {
+      "n": "align-vertical-justify-start"
+    },
+    {
+      "n": "message-circle-text"
+    },
+    {
+      "n": "person-wheelchair"
+    },
+    {
+      "n": "waves-ladder"
+    },
+    {
+      "n": "table-of-contents"
+    },
+    {
+      "n": "sun-dim"
+    },
+    {
+      "n": "hammer"
+    },
+    {
+      "n": "bot-check"
+    },
+    {
+      "n": "square-plus"
+    },
+    {
+      "n": "spray-can"
+    },
+    {
+      "n": "circle-ellipsis"
+    },
+    {
+      "n": "person-sitting"
+    },
+    {
+      "n": "diamond-plus"
+    },
+    {
+      "n": "bot-x"
+    },
+    {
+      "n": "midi-port"
+    },
+    {
+      "n": "clipboard-list"
+    },
+    {
+      "n": "between-vertical-start"
+    },
+    {
+      "n": "gem"
+    },
+    {
+      "n": "refresh-ccw-dot"
+    },
+    {
+      "n": "squares-subtract"
+    },
+    {
+      "n": "thermometer-sun"
+    },
+    {
+      "n": "image-upscale"
+    },
+    {
+      "n": "flame"
+    },
+    {
+      "n": "road"
+    },
+    {
+      "n": "calculator"
+    },
+    {
+      "n": "groceries"
+    },
+    {
+      "n": "milestone"
+    },
+    {
+      "n": "stroke-line-cap-butt"
+    },
+    {
+      "n": "square-asterisk"
+    },
+    {
+      "n": "circle-dashed"
+    },
+    {
+      "n": "mic-off"
+    },
+    {
+      "n": "circle-dot-dashed"
+    },
+    {
+      "n": "squircle-dashed"
+    },
+    {
+      "n": "align-center-horizontal"
+    },
+    {
+      "n": "align-center-vertical"
+    },
+    {
+      "n": "align-end-horizontal"
+    },
+    {
+      "n": "align-end-vertical"
+    },
+    {
+      "n": "align-horizontal-distribute-end"
+    },
+    {
+      "n": "align-horizontal-distribute-start"
+    },
+    {
+      "n": "align-horizontal-justify-center"
+    },
+    {
+      "n": "align-horizontal-justify-end"
+    },
+    {
+      "n": "align-horizontal-justify-start"
+    },
+    {
+      "n": "align-start-horizontal"
+    },
+    {
+      "n": "align-start-vertical"
+    },
+    {
+      "n": "align-vertical-distribute-end"
+    },
+    {
+      "n": "align-vertical-distribute-start"
+    },
+    {
+      "n": "ellipsis"
+    },
+    {
+      "n": "mic-audio-lines"
+    },
+    {
+      "n": "arrow-down-to-line"
+    },
+    {
+      "n": "umbrella"
+    },
+    {
+      "n": "thermometer"
+    },
+    {
+      "n": "grape"
+    },
+    {
+      "n": "milk"
+    },
+    {
+      "n": "waves-arrow-down"
+    },
+    {
+      "n": "flask-conical"
+    },
+    {
+      "n": "flask-round"
+    },
+    {
+      "n": "test-tubes"
+    },
+    {
+      "n": "blender"
+    },
+    {
+      "n": "square-pen"
+    },
+    {
+      "n": "waves-arrow-up"
+    },
+    {
+      "n": "park"
+    },
+    {
+      "n": "clipboard-check"
+    },
+    {
+      "n": "graph-star"
+    },
+    {
+      "n": "rotate-cw-clock"
+    },
+    {
+      "n": "shrink"
+    },
+    {
+      "n": "mailbox"
+    },
+    {
+      "n": "divide"
+    },
+    {
+      "n": "message-circle-off"
+    },
+    {
+      "n": "message-circle-x"
+    },
+    {
+      "n": "message-square-off"
+    },
+    {
+      "n": "message-square-x"
+    },
+    {
+      "n": "mouth-off"
+    },
+    {
+      "n": "cup-soda"
+    },
+    {
+      "n": "balloon"
+    },
+    {
+      "n": "audio-lines-off"
+    },
+    {
+      "n": "usb-c-port"
+    },
+    {
+      "n": "fish-off"
+    },
+    {
+      "n": "chevron-right"
+    },
+    {
+      "n": "gallery-horizontal"
+    },
+    {
+      "n": "gallery-vertical"
+    },
+    {
+      "n": "house-plus"
+    },
+    {
+      "n": "circle-letter-l"
+    },
+    {
+      "n": "letter-l"
+    },
+    {
+      "n": "square-letter-l"
+    },
+    {
+      "n": "computer"
+    },
+    {
+      "n": "bubbles"
+    },
+    {
+      "n": "snowflake"
+    },
+    {
+      "n": "eject"
+    },
+    {
+      "n": "coffee"
+    },
+    {
+      "n": "rabbit"
+    },
+    {
+      "n": "arrow-down-up"
+    },
+    {
+      "n": "square-chevron-right"
+    },
+    {
+      "n": "tennis-ball"
+    },
+    {
+      "n": "dumbbell"
+    },
+    {
+      "n": "trees"
+    },
+    {
+      "n": "circle-letter-w"
+    },
+    {
+      "n": "letter-w"
+    },
+    {
+      "n": "square-letter-w"
+    },
+    {
+      "n": "person-swimming"
+    },
+    {
+      "n": "diagram-flow-vertical"
+    },
+    {
+      "n": "hand"
+    },
+    {
+      "n": "hiking-stick"
+    },
+    {
+      "n": "galaxy"
+    },
+    {
+      "n": "cloud-lightning"
+    },
+    {
+      "n": "between-vertical-end"
+    },
+    {
+      "n": "parentheses"
+    },
+    {
+      "n": "leaf"
+    },
+    {
+      "n": "shrimp"
+    },
+    {
+      "n": "badge-percent"
+    },
+    {
+      "n": "book-open"
+    },
+    {
+      "n": "euro"
+    },
+    {
+      "n": "hop"
+    },
+    {
+      "n": "minus"
+    },
+    {
+      "n": "person-running"
+    },
+    {
+      "n": "wind-arrow-down"
+    },
+    {
+      "n": "folder-network"
+    },
+    {
+      "n": "wand"
+    },
+    {
+      "n": "code"
+    },
+    {
+      "n": "credit-card-minus"
+    },
+    {
+      "n": "fire-extinguisher"
+    },
+    {
+      "n": "battery-full"
+    },
+    {
+      "n": "list-x"
+    },
+    {
+      "n": "memory-stick"
+    },
+    {
+      "n": "party-popper"
+    },
+    {
+      "n": "heart-pulse"
+    },
+    {
+      "n": "faucet"
+    },
+    {
+      "n": "square-stack"
+    },
+    {
+      "n": "cpu"
+    },
+    {
+      "n": "shrub"
+    },
+    {
+      "n": "line-dot-bottom-vertical"
+    },
+    {
+      "n": "gpu"
+    },
+    {
+      "n": "git-branch"
+    },
+    {
+      "n": "microchip"
+    },
+    {
+      "n": "diagram-sankey"
+    },
+    {
+      "n": "audio-lines-x"
+    },
+    {
+      "n": "wind"
+    },
+    {
+      "n": "zodiac-aries"
+    },
+    {
+      "n": "square-axis-horizontal"
+    },
+    {
+      "n": "square-axis-vertical"
+    },
+    {
+      "n": "check-check"
+    },
+    {
+      "n": "lollipop"
+    },
+    {
+      "n": "scratch-blocks"
+    },
+    {
+      "n": "circle-speed-lines"
+    },
+    {
+      "n": "sandwich"
+    },
+    {
+      "n": "screen-share"
+    },
+    {
+      "n": "file-axis-3d"
+    },
+    {
+      "n": "move-3d"
+    },
+    {
+      "n": "tablets"
+    },
+    {
+      "n": "pencil-ruler"
+    },
+    {
+      "n": "cloudy"
+    },
+    {
+      "n": "dog"
+    },
+    {
+      "n": "house-arrow-left"
+    },
+    {
+      "n": "angle"
+    },
+    {
+      "n": "book-copy"
+    },
+    {
+      "n": "text-wrap"
+    },
+    {
+      "n": "turtle"
+    },
+    {
+      "n": "bean"
+    },
+    {
+      "n": "square-dimensions"
+    },
+    {
+      "n": "folder-search"
+    },
+    {
+      "n": "circle-letter-u"
+    },
+    {
+      "n": "square-letter-u"
+    },
+    {
+      "n": "credit-card-check"
+    },
+    {
+      "n": "droplet"
+    },
+    {
+      "n": "tram-front"
+    },
+    {
+      "n": "apple"
+    },
+    {
+      "n": "box-dashed"
+    },
+    {
+      "n": "zodiac-scorpio"
+    },
+    {
+      "n": "droplets"
+    },
+    {
+      "n": "toothbrush-sparkles"
+    },
+    {
+      "n": "arrow-big-up-dash"
+    },
+    {
+      "n": "handshake"
+    },
+    {
+      "n": "ticket-x"
+    },
+    {
+      "n": "virus-off"
+    },
+    {
+      "n": "eye-closed"
+    },
+    {
+      "n": "bookmark-off"
+    },
+    {
+      "n": "star-half"
+    },
+    {
+      "n": "swatch-book"
+    },
+    {
+      "n": "shuttlecock"
+    },
+    {
+      "n": "brush-cleaning"
+    },
+    {
+      "n": "stroke-width"
+    },
+    {
+      "n": "rocking-chair"
+    },
+    {
+      "n": "grid-3x3"
+    },
+    {
+      "n": "file-code"
+    },
+    {
+      "n": "zodiac-taurus"
+    },
+    {
+      "n": "tally-4"
+    },
+    {
+      "n": "file-headphone"
+    },
+    {
+      "n": "skull"
+    },
+    {
+      "n": "square-library"
+    },
+    {
+      "n": "hat-glasses"
+    },
+    {
+      "n": "shield-x"
+    },
+    {
+      "n": "list-minus"
+    },
+    {
+      "n": "library"
+    },
+    {
+      "n": "git-compare"
+    },
+    {
+      "n": "rainbow"
+    },
+    {
+      "n": "chevrons-down-up-offset"
+    },
+    {
+      "n": "phone-off"
+    },
+    {
+      "n": "ad"
+    },
+    {
+      "n": "virus"
+    },
+    {
+      "n": "tornado"
+    },
+    {
+      "n": "briefcase-medical"
+    },
+    {
+      "n": "waves-horizontal"
+    },
+    {
+      "n": "languages"
+    },
+    {
+      "n": "package-open"
+    },
+    {
+      "n": "ruler"
+    },
+    {
+      "n": "diamond-minus"
+    },
+    {
+      "n": "square-minus"
+    },
+    {
+      "n": "user-shield"
+    },
+    {
+      "n": "hash"
+    },
+    {
+      "n": "book-image"
+    },
+    {
+      "n": "diagram-flow-horizontal"
+    },
+    {
+      "n": "football"
+    },
+    {
+      "n": "torus"
+    },
+    {
+      "n": "sport-shoe"
+    },
+    {
+      "n": "donut"
+    },
+    {
+      "n": "link-off"
+    },
+    {
+      "n": "playing-cards-fan"
+    },
+    {
+      "n": "popcorn"
+    },
+    {
+      "n": "bangladeshi-taka"
+    },
+    {
+      "n": "git-graph"
+    },
+    {
+      "n": "face-grinning"
+    },
+    {
+      "n": "monitor-activity"
+    },
+    {
+      "n": "stroke-line-join-bevel"
+    },
+    {
+      "n": "percent"
+    },
+    {
+      "n": "stroke-line-cap-square"
+    },
+    {
+      "n": "flower"
+    },
+    {
+      "n": "eye-dashed"
+    },
+    {
+      "n": "soap-dispenser-droplet"
+    },
+    {
+      "n": "test-tube"
+    },
+    {
+      "n": "circuit-board"
+    },
+    {
+      "n": "binoculars"
+    },
+    {
+      "n": "person-walking"
+    },
+    {
+      "n": "numbers"
+    },
+    {
+      "n": "server-cog"
+    },
+    {
+      "n": "server-plus"
+    },
+    {
+      "n": "lighthouse"
+    },
+    {
+      "n": "disc"
+    },
+    {
+      "n": "ball-wave"
+    },
+    {
+      "n": "table-columns-split"
+    },
+    {
+      "n": "table-rows-split"
+    },
+    {
+      "n": "chart-bar-decreasing"
+    },
+    {
+      "n": "chart-column-decreasing"
+    },
+    {
+      "n": "chart-no-axes-column-decreasing"
+    },
+    {
+      "n": "trending-down"
+    },
+    {
+      "n": "toolbox"
+    },
+    {
+      "n": "dollar-sign"
+    },
+    {
+      "n": "graph-hub"
+    },
+    {
+      "n": "cctv"
+    },
+    {
+      "n": "graph-path"
+    },
+    {
+      "n": "database-x"
+    },
+    {
+      "n": "zodiac-aquarius"
+    },
+    {
+      "n": "joystick"
+    },
+    {
+      "n": "globe-off"
+    },
+    {
+      "n": "bed"
+    },
+    {
+      "n": "clover"
+    },
+    {
+      "n": "dessert"
+    },
+    {
+      "n": "tally-1"
+    },
+    {
+      "n": "non-binary"
+    },
+    {
+      "n": "boxing-glove"
+    },
+    {
+      "n": "book-up"
+    },
+    {
+      "n": "iv-bag"
+    },
+    {
+      "n": "gavel"
+    },
+    {
+      "n": "chevrons-right-left-offset"
+    },
+    {
+      "n": "scissors"
+    },
+    {
+      "n": "eye-off"
+    },
+    {
+      "n": "calendar-x"
+    },
+    {
+      "n": "zoom-out"
+    },
+    {
+      "n": "scale-3d"
+    },
+    {
+      "n": "layer-arrow-up"
+    },
+    {
+      "n": "waypoints"
+    },
+    {
+      "n": "person-arms-spread"
+    },
+    {
+      "n": "baby"
+    },
+    {
+      "n": "letter-u"
+    },
+    {
+      "n": "circle-letter-b"
+    },
+    {
+      "n": "square-letter-b"
+    },
+    {
+      "n": "rotate-ccw-clock"
+    },
+    {
+      "n": "crosshair"
+    },
+    {
+      "n": "projector"
+    },
+    {
+      "n": "table-tennis"
+    },
+    {
+      "n": "shield-plus"
+    },
+    {
+      "n": "toy-brick"
+    },
+    {
+      "n": "bath"
+    },
+    {
+      "n": "shower-head"
+    },
+    {
+      "n": "trash-leaf"
+    },
+    {
+      "n": "armchair"
+    },
+    {
+      "n": "sofa"
+    },
+    {
+      "n": "cable-car"
+    },
+    {
+      "n": "battery-plus"
+    },
+    {
+      "n": "package-question-mark"
+    },
+    {
+      "n": "book-lock"
+    },
+    {
+      "n": "credit-card-x"
+    },
+    {
+      "n": "slice"
+    },
+    {
+      "n": "chart-spline"
+    },
+    {
+      "n": "activity"
+    },
+    {
+      "n": "square-activity"
+    },
+    {
+      "n": "jacket"
+    },
+    {
+      "n": "snail"
+    },
+    {
+      "n": "dice-3"
+    },
+    {
+      "n": "beach-ball"
+    },
+    {
+      "n": "square-slash"
+    },
+    {
+      "n": "circle-letter-m"
+    },
+    {
+      "n": "paint-bucket"
+    },
+    {
+      "n": "plant-pot"
+    },
+    {
+      "n": "sprout"
+    },
+    {
+      "n": "globe-x"
+    },
+    {
+      "n": "letter-m"
+    },
+    {
+      "n": "chess-queen"
+    },
+    {
+      "n": "chess-king"
+    },
+    {
+      "n": "tent"
+    },
+    {
+      "n": "venetian-mask"
+    },
+    {
+      "n": "house-wifi"
+    },
+    {
+      "n": "parasol"
+    },
+    {
+      "n": "hand-heart"
+    },
+    {
+      "n": "briefcase-business"
+    },
+    {
+      "n": "circle-dollar-sign"
+    },
+    {
+      "n": "square-code"
+    },
+    {
+      "n": "footprints"
+    },
+    {
+      "n": "bird"
+    },
+    {
+      "n": "bone"
+    },
+    {
+      "n": "line-height"
+    },
+    {
+      "n": "weight"
+    },
+    {
+      "n": "voicemail"
+    },
+    {
+      "n": "brick-wall-fire"
+    },
+    {
+      "n": "book-dashed"
+    },
+    {
+      "n": "circle-letter-o"
+    },
+    {
+      "n": "letter-o"
+    },
+    {
+      "n": "square-letter-o"
+    },
+    {
+      "n": "circle-letter-x"
+    },
+    {
+      "n": "letter-x"
+    },
+    {
+      "n": "square-letter-x"
+    },
+    {
+      "n": "mountain-snow"
+    },
+    {
+      "n": "plug"
+    },
+    {
+      "n": "credit-card-reader"
+    },
+    {
+      "n": "zodiac-leo"
+    },
+    {
+      "n": "tally-2"
+    },
+    {
+      "n": "cinema"
+    },
+    {
+      "n": "zodiac-gemini"
+    },
+    {
+      "n": "roller-coaster"
+    },
+    {
+      "n": "axis-3d"
+    },
+    {
+      "n": "mirror-rectangular"
+    },
+    {
+      "n": "syringe"
+    },
+    {
+      "n": "drone"
+    },
+    {
+      "n": "venus"
+    },
+    {
+      "n": "nepali-rupee"
+    },
+    {
+      "n": "thumbs-down"
+    },
+    {
+      "n": "heart-off"
+    },
+    {
+      "n": "lens-concave"
+    },
+    {
+      "n": "lens-convex"
+    },
+    {
+      "n": "stroke-line-join-miter"
+    },
+    {
+      "n": "file-search"
+    },
+    {
+      "n": "hourglass-cog"
+    },
+    {
+      "n": "inspection-panel"
+    },
+    {
+      "n": "person-ellipse"
+    },
+    {
+      "n": "cloud-drizzle"
+    },
+    {
+      "n": "cake"
+    },
+    {
+      "n": "mars-stroke"
+    },
+    {
+      "n": "chart-candlestick"
+    },
+    {
+      "n": "square-terminal"
+    },
+    {
+      "n": "ice-skate"
+    },
+    {
+      "n": "salad"
+    },
+    {
+      "n": "badge-check"
+    },
+    {
+      "n": "link-broken"
+    },
+    {
+      "n": "infinity"
+    },
+    {
+      "n": "terminal"
+    },
+    {
+      "n": "map-pin-check"
+    },
+    {
+      "n": "anchor"
+    },
+    {
+      "n": "shield-check"
+    },
+    {
+      "n": "book-key"
+    },
+    {
+      "n": "stairs-arrow-down-left"
+    },
+    {
+      "n": "layers-arrow-up"
+    },
+    {
+      "n": "chocolate-bar"
+    },
+    {
+      "n": "transgender"
+    },
+    {
+      "n": "circle-bounce"
+    },
+    {
+      "n": "bacon"
+    },
+    {
+      "n": "image-exclamation-point"
+    },
+    {
+      "n": "letter-b"
+    },
+    {
+      "n": "book-x"
+    },
+    {
+      "n": "monitor-cloud"
+    },
+    {
+      "n": "lamp-wall-down"
+    },
+    {
+      "n": "lamp-wall-up"
+    },
+    {
+      "n": "goal"
+    },
+    {
+      "n": "dice-2"
+    },
+    {
+      "n": "book-down"
+    },
+    {
+      "n": "amphora"
+    },
+    {
+      "n": "repeat-off"
+    },
+    {
+      "n": "cheese"
+    },
+    {
+      "n": "package-check"
+    },
+    {
+      "n": "dice-1"
+    },
+    {
+      "n": "mirror-round"
+    },
+    {
+      "n": "broom"
+    },
+    {
+      "n": "workflow"
+    },
+    {
+      "n": "bot-minus"
+    },
+    {
+      "n": "wifi-off"
+    },
+    {
+      "n": "dices"
+    },
+    {
+      "n": "turntable"
+    },
+    {
+      "n": "dice-4"
+    },
+    {
+      "n": "mars"
+    },
+    {
+      "n": "dice-6"
+    },
+    {
+      "n": "dice-5"
+    },
+    {
+      "n": "rat"
+    },
+    {
+      "n": "archive-arrow-up"
+    },
+    {
+      "n": "scan-heart"
+    },
+    {
+      "n": "fishing-rod"
+    },
+    {
+      "n": "chart-quadrant"
+    },
+    {
+      "n": "circle-dot"
+    },
+    {
+      "n": "binary"
+    },
+    {
+      "n": "reply-all"
+    },
+    {
+      "n": "square-letter-m"
+    },
+    {
+      "n": "circle-letter-j"
+    },
+    {
+      "n": "letter-j"
+    },
+    {
+      "n": "square-letter-j"
+    },
+    {
+      "n": "biceps-flexed"
+    },
+    {
+      "n": "book-minus"
+    },
+    {
+      "n": "venus-and-mars"
+    },
+    {
+      "n": "brick-wall"
+    },
+    {
+      "n": "circle-letter-k"
+    },
+    {
+      "n": "letter-k"
+    },
+    {
+      "n": "square-letter-k"
+    },
+    {
+      "n": "toothbrush"
+    },
+    {
+      "n": "washing-machine"
+    },
+    {
+      "n": "car-taxi-front"
+    },
+    {
+      "n": "touchpad"
+    },
+    {
+      "n": "chess-knight"
+    },
+    {
+      "n": "layers-arrow-down"
+    },
+    {
+      "n": "axe"
+    },
+    {
+      "n": "circle-letter-z"
+    },
+    {
+      "n": "letter-z"
+    },
+    {
+      "n": "square-letter-z"
+    },
+    {
+      "n": "hospital"
+    },
+    {
+      "n": "ribbon"
+    },
+    {
+      "n": "spell-check"
+    },
+    {
+      "n": "tree-palm"
+    },
+    {
+      "n": "banknote-arrow-down"
+    },
+    {
+      "n": "hamburger"
+    },
+    {
+      "n": "file-terminal"
+    },
+    {
+      "n": "baseball"
+    },
+    {
+      "n": "playing-cards"
+    },
+    {
+      "n": "heart-crack"
+    },
+    {
+      "n": "search-code"
+    },
+    {
+      "n": "carton"
+    },
+    {
+      "n": "chess-rook"
+    },
+    {
+      "n": "refrigerator"
+    },
+    {
+      "n": "shell"
+    },
+    {
+      "n": "face-neutral"
+    },
+    {
+      "n": "trending-up-down"
+    },
+    {
+      "n": "zodiac-libra"
+    },
+    {
+      "n": "receipt-turkish-lira"
+    },
+    {
+      "n": "proportions"
+    },
+    {
+      "n": "ratio"
+    },
+    {
+      "n": "stroke-line-cap-round"
+    },
+    {
+      "n": "golf-ball"
+    },
+    {
+      "n": "chess-pawn"
+    },
+    {
+      "n": "ticket-minus"
+    },
+    {
+      "n": "split"
+    },
+    {
+      "n": "ear-off"
+    },
+    {
+      "n": "ship"
+    },
+    {
+      "n": "mango"
+    },
+    {
+      "n": "theater"
+    },
+    {
+      "n": "bow-arrow"
+    },
+    {
+      "n": "toilet"
+    },
+    {
+      "n": "spool"
+    },
+    {
+      "n": "equal-approximately-not"
+    },
+    {
+      "n": "wifi-lock"
+    },
+    {
+      "n": "user-round-stethoscope"
+    },
+    {
+      "n": "volleyball"
+    },
+    {
+      "n": "cannabis"
+    },
+    {
+      "n": "unplug"
+    },
+    {
+      "n": "waves-vertical"
+    },
+    {
+      "n": "barrel"
+    },
+    {
+      "n": "user-search"
+    },
+    {
+      "n": "cloud-off"
+    },
+    {
+      "n": "chart-bell-curve"
+    },
+    {
+      "n": "bowling"
+    },
+    {
+      "n": "exclamation-mark"
+    },
+    {
+      "n": "pipette"
+    },
+    {
+      "n": "stroke-line-join-round"
+    },
+    {
+      "n": "mountain"
+    },
+    {
+      "n": "thermometer-snowflake"
+    },
+    {
+      "n": "chess-bishop"
+    },
+    {
+      "n": "mop"
+    },
+    {
+      "n": "circle-letter-g"
+    },
+    {
+      "n": "square-letter-g"
+    },
+    {
+      "n": "image-play"
+    },
+    {
+      "n": "letter-g"
+    },
+    {
+      "n": "user-exclamation-point"
+    },
+    {
+      "n": "flame-kindling"
+    },
+    {
+      "n": "bomb"
+    },
+    {
+      "n": "pen-tool"
+    },
+    {
+      "n": "face-slightly-frowning"
+    },
+    {
+      "n": "person-height"
+    },
+    {
+      "n": "anvil"
+    },
+    {
+      "n": "phone-forwarded"
+    },
+    {
+      "n": "power-off"
+    },
+    {
+      "n": "book-audio"
+    },
+    {
+      "n": "book-headphones"
+    },
+    {
+      "n": "rose"
+    },
+    {
+      "n": "mosque"
+    },
+    {
+      "n": "caravan"
+    },
+    {
+      "n": "playing-card"
+    },
+    {
+      "n": "paint-roller"
+    },
+    {
+      "n": "rotate-3d"
+    },
+    {
+      "n": "move-up"
+    },
+    {
+      "n": "user-minus"
+    },
+    {
+      "n": "user-round-minus"
+    },
+    {
+      "n": "user-round-x"
+    },
+    {
+      "n": "user-x"
+    },
+    {
+      "n": "hole"
+    },
+    {
+      "n": "calendar-cog"
+    },
+    {
+      "n": "calendar-search"
+    },
+    {
+      "n": "sailboat"
+    },
+    {
+      "n": "mound-shovel"
+    },
+    {
+      "n": "captions"
+    },
+    {
+      "n": "folder-git"
+    },
+    {
+      "n": "folder-root"
+    },
+    {
+      "n": "folder-open-dot"
+    },
+    {
+      "n": "ferris-wheel"
+    },
+    {
+      "n": "book-open-text"
+    },
+    {
+      "n": "book-text"
+    },
+    {
+      "n": "bug-off"
+    },
+    {
+      "n": "heart-minus"
+    },
+    {
+      "n": "heart-x"
+    },
+    {
+      "n": "timer-off"
+    },
+    {
+      "n": "vegan"
+    },
+    {
+      "n": "cigarette"
+    },
+    {
+      "n": "circle-slash-2"
+    },
+    {
+      "n": "heater"
+    },
+    {
+      "n": "towel-rack"
+    },
+    {
+      "n": "indian-rupee"
+    },
+    {
+      "n": "cloud-hail"
+    },
+    {
+      "n": "cloud-rain"
+    },
+    {
+      "n": "cloud-sun-rain"
+    },
+    {
+      "n": "bone-fracture"
+    },
+    {
+      "n": "pill-bottle"
+    },
+    {
+      "n": "banknote-x"
+    },
+    {
+      "n": "lectern"
+    },
+    {
+      "n": "move-down"
+    },
+    {
+      "n": "air-vent"
+    },
+    {
+      "n": "chart-bar"
+    },
+    {
+      "n": "chart-column"
+    },
+    {
+      "n": "pocket-knife"
+    },
+    {
+      "n": "atom"
+    },
+    {
+      "n": "phone-missed"
+    },
+    {
+      "n": "fuel"
+    },
+    {
+      "n": "clock-12"
+    },
+    {
+      "n": "broccoli"
+    },
+    {
+      "n": "bluetooth-searching"
+    },
+    {
+      "n": "avocado"
+    },
+    {
+      "n": "shield-question-mark"
+    },
+    {
+      "n": "shield-exclamation-point"
+    },
+    {
+      "n": "shield-ban"
+    },
+    {
+      "n": "clipboard-pen"
+    },
+    {
+      "n": "file-pen"
+    },
+    {
+      "n": "shield-off"
+    },
+    {
+      "n": "beef-off"
+    },
+    {
+      "n": "egg-off"
+    },
+    {
+      "n": "database-zap"
+    },
+    {
+      "n": "hands-folded"
+    },
+    {
+      "n": "list-filter"
+    },
+    {
+      "n": "file-diff"
+    },
+    {
+      "n": "wheat"
+    },
+    {
+      "n": "person-walking-cane"
+    },
+    {
+      "n": "bluetooth-connected"
+    },
+    {
+      "n": "flashlight-off"
+    },
+    {
+      "n": "satellite"
+    },
+    {
+      "n": "haze"
+    },
+    {
+      "n": "badge-x"
+    },
+    {
+      "n": "bluetooth-off"
+    },
+    {
+      "n": "file-x"
+    },
+    {
+      "n": "signal-zero"
+    },
+    {
+      "n": "carrot"
+    },
+    {
+      "n": "loader-pinwheel"
+    },
+    {
+      "n": "sword"
+    },
+    {
+      "n": "perfume-bottle"
+    },
+    {
+      "n": "lamp-floor"
+    },
+    {
+      "n": "fan"
+    },
+    {
+      "n": "cloud-moon-rain"
+    },
+    {
+      "n": "radio-tower"
+    },
+    {
+      "n": "microwave"
+    },
+    {
+      "n": "bean-off"
+    },
+    {
+      "n": "candy-off"
+    },
+    {
+      "n": "hop-off"
+    },
+    {
+      "n": "shrimp-off"
+    },
+    {
+      "n": "wheat-off"
+    },
+    {
+      "n": "graph-ring"
+    },
+    {
+      "n": "screen-share-off"
+    },
+    {
+      "n": "swords"
+    },
+    {
+      "n": "candy-cane"
+    },
+    {
+      "n": "tube-lotion"
+    },
+    {
+      "n": "philippine-peso"
+    },
+    {
+      "n": "subscript"
+    },
+    {
+      "n": "app-window-x"
+    },
+    {
+      "n": "database-search"
+    },
+    {
+      "n": "broom-sparkles"
+    },
+    {
+      "n": "carton-off"
+    },
+    {
+      "n": "square-dot"
+    },
+    {
+      "n": "bowl-chopsticks"
+    },
+    {
+      "n": "glasses"
+    },
+    {
+      "n": "bug-play"
+    },
+    {
+      "n": "package-2"
+    },
+    {
+      "n": "worm"
+    },
+    {
+      "n": "superscript"
+    },
+    {
+      "n": "emirati-dirham"
+    },
+    {
+      "n": "file-question-mark"
+    },
+    {
+      "n": "receipt-pound-sterling"
+    },
+    {
+      "n": "calendar-clock"
+    },
+    {
+      "n": "citrus"
+    },
+    {
+      "n": "creative-commons"
+    },
+    {
+      "n": "cloud-fog"
+    },
+    {
+      "n": "book-up-2"
+    },
+    {
+      "n": "shovel"
+    },
+    {
+      "n": "key-square"
+    },
+    {
+      "n": "cloud-sun"
+    },
+    {
+      "n": "battery-low"
+    },
+    {
+      "n": "cloud-snow"
+    },
+    {
+      "n": "dna"
+    },
+    {
+      "n": "flag-off"
+    },
+    {
+      "n": "move-right"
+    },
+    {
+      "n": "notebook-pen"
+    },
+    {
+      "n": "umbrella-off"
+    },
+    {
+      "n": "square-arrow-up-left-enter"
+    },
+    {
+      "n": "code-xml"
+    },
+    {
+      "n": "captions-off"
+    },
+    {
+      "n": "search-check"
+    },
+    {
+      "n": "turkish-lira"
+    },
+    {
+      "n": "tombstone"
+    },
+    {
+      "n": "camera-off"
+    },
+    {
+      "n": "milk-off"
+    },
+    {
+      "n": "nut-off"
+    },
+    {
+      "n": "wine-off"
+    },
+    {
+      "n": "layout-dashboard"
+    },
+    {
+      "n": "navigation-off"
+    },
+    {
+      "n": "face-expressionless"
+    },
+    {
+      "n": "ship-wheel"
+    },
+    {
+      "n": "bookmark-check"
+    },
+    {
+      "n": "heading-1"
+    },
+    {
+      "n": "folder-check"
+    },
+    {
+      "n": "clock-arrow-up"
+    },
+    {
+      "n": "video-off"
+    },
+    {
+      "n": "clock-arrow-down"
+    },
+    {
+      "n": "lasso-select"
+    },
+    {
+      "n": "heading-2"
+    },
+    {
+      "n": "receipt-russian-ruble"
+    },
+    {
+      "n": "globe-clock"
+    },
+    {
+      "n": "heading-3"
+    },
+    {
+      "n": "leafy-green"
+    },
+    {
+      "n": "heading-4"
+    },
+    {
+      "n": "heading-5"
+    },
+    {
+      "n": "heading-6"
+    },
+    {
+      "n": "keyboard-off"
+    },
+    {
+      "n": "alarm-clock-plus"
+    },
+    {
+      "n": "arrow-down-0-1"
+    },
+    {
+      "n": "arrow-down-1-0"
+    },
+    {
+      "n": "arrow-down-a-z"
+    },
+    {
+      "n": "arrow-down-left"
+    },
+    {
+      "n": "arrow-down-narrow-wide"
+    },
+    {
+      "n": "arrow-down-right"
+    },
+    {
+      "n": "arrow-down-wide-narrow"
+    },
+    {
+      "n": "arrow-left-from-line"
+    },
+    {
+      "n": "arrow-left-to-line"
+    },
+    {
+      "n": "arrow-up-0-1"
+    },
+    {
+      "n": "arrow-up-1-0"
+    },
+    {
+      "n": "arrow-up-a-z"
+    },
+    {
+      "n": "arrow-up-left"
+    },
+    {
+      "n": "arrow-up-narrow-wide"
+    },
+    {
+      "n": "arrow-up-right"
+    },
+    {
+      "n": "arrow-up-wide-narrow"
+    },
+    {
+      "n": "arrows-from-axis-dashed-horizontal"
+    },
+    {
+      "n": "arrows-from-axis-dashed-vertical"
+    },
+    {
+      "n": "arrows-from-axis-horizontal"
+    },
+    {
+      "n": "arrows-from-axis-vertical"
+    },
+    {
+      "n": "arrows-to-axis-dashed-horizontal"
+    },
+    {
+      "n": "arrows-to-axis-dashed-vertical"
+    },
+    {
+      "n": "arrows-to-axis-horizontal"
+    },
+    {
+      "n": "arrows-to-axis-vertical"
+    },
+    {
+      "n": "azerbaijani-manat"
+    },
+    {
+      "n": "badge-minus"
+    },
+    {
+      "n": "badge-plus"
+    },
+    {
+      "n": "badge-question-mark"
+    },
+    {
+      "n": "battery-charging"
+    },
+    {
+      "n": "battery-exclamation-point"
+    },
+    {
+      "n": "battery-medium"
+    },
+    {
+      "n": "bed-double"
+    },
+    {
+      "n": "bed-single"
+    },
+    {
+      "n": "beer-off"
+    },
+    {
+      "n": "bell-check"
+    },
+    {
+      "n": "bell-dot"
+    },
+    {
+      "n": "bell-ring"
+    },
+    {
+      "n": "book-exclamation-point"
+    },
+    {
+      "n": "book-search"
+    },
+    {
+      "n": "bookmark-minus"
+    },
+    {
+      "n": "bookmark-plus"
+    },
+    {
+      "n": "bookmark-x"
+    },
+    {
+      "n": "bot-message-square"
+    },
+    {
+      "n": "bot-off"
+    },
+    {
+      "n": "bot-plus"
+    },
+    {
+      "n": "brain-circuit"
+    },
+    {
+      "n": "brain-cog"
+    },
+    {
+      "n": "brain-off"
+    },
+    {
+      "n": "bug-stop"
+    },
+    {
+      "n": "bus-front"
+    },
+    {
+      "n": "cake-slice"
+    },
+    {
+      "n": "calendar-arrow-down"
+    },
+    {
+      "n": "calendar-arrow-up"
+    },
+    {
+      "n": "calendar-check-2"
+    },
+    {
+      "n": "calendar-fold"
+    },
+    {
+      "n": "calendar-minus"
+    },
+    {
+      "n": "calendar-minus-2"
+    },
+    {
+      "n": "calendar-off"
+    },
+    {
+      "n": "calendar-plus-2"
+    },
+    {
+      "n": "calendar-x-2"
+    },
+    {
+      "n": "camcorder-off"
+    },
+    {
+      "n": "cannabis-off"
+    },
+    {
+      "n": "car-front"
+    },
+    {
+      "n": "cctv-off"
+    },
+    {
+      "n": "chart-area"
+    },
+    {
+      "n": "chart-bar-big"
+    },
+    {
+      "n": "chart-bar-stacked"
+    },
+    {
+      "n": "chart-column-big"
+    },
+    {
+      "n": "chart-column-stacked"
+    },
+    {
+      "n": "chart-line"
+    },
+    {
+      "n": "chart-no-axes-column"
+    },
+    {
+      "n": "chart-pie"
+    },
+    {
+      "n": "chart-scatter"
+    },
+    {
+      "n": "check-line"
+    },
+    {
+      "n": "chevrons-down-up"
+    },
+    {
+      "n": "chevrons-from-axis-dashed-horizontal"
+    },
+    {
+      "n": "chevrons-from-axis-dashed-vertical"
+    },
+    {
+      "n": "chevrons-from-axis-horizontal"
+    },
+    {
+      "n": "chevrons-from-axis-vertical"
+    },
+    {
+      "n": "chevrons-left-right"
+    },
+    {
+      "n": "chevrons-right-left"
+    },
+    {
+      "n": "chevrons-to-axis-dashed-horizontal"
+    },
+    {
+      "n": "chevrons-to-axis-dashed-vertical"
+    },
+    {
+      "n": "chevrons-to-axis-horizontal"
+    },
+    {
+      "n": "chevrons-to-axis-vertical"
+    },
+    {
+      "n": "chevrons-up-down"
+    },
+    {
+      "n": "cigarette-off"
+    },
+    {
+      "n": "circle-arrow-down-left-exit"
+    },
+    {
+      "n": "circle-arrow-down-right-exit"
+    },
+    {
+      "n": "circle-arrow-up-right-exit"
+    },
+    {
+      "n": "circle-check"
+    },
+    {
+      "n": "circle-check-big"
+    },
+    {
+      "n": "circle-exclamation-point"
+    },
+    {
+      "n": "circle-letter-p-off"
+    },
+    {
+      "n": "circle-question-mark"
+    },
+    {
+      "n": "circle-user"
+    },
+    {
+      "n": "circle-user-round"
+    },
+    {
+      "n": "clipboard-copy"
+    },
+    {
+      "n": "clipboard-paste"
+    },
+    {
+      "n": "clipboard-pen-line"
+    },
+    {
+      "n": "clipboard-x"
+    },
+    {
+      "n": "clock-1"
+    },
+    {
+      "n": "clock-10"
+    },
+    {
+      "n": "clock-11"
+    },
+    {
+      "n": "clock-2"
+    },
+    {
+      "n": "clock-3"
+    },
+    {
+      "n": "clock-4"
+    },
+    {
+      "n": "clock-5"
+    },
+    {
+      "n": "clock-6"
+    },
+    {
+      "n": "clock-7"
+    },
+    {
+      "n": "clock-8"
+    },
+    {
+      "n": "clock-9"
+    },
+    {
+      "n": "clock-check"
+    },
+    {
+      "n": "clock-fading"
+    },
+    {
+      "n": "clock-plus"
+    },
+    {
+      "n": "cloud-rain-wind"
+    },
+    {
+      "n": "contact-round"
+    },
+    {
+      "n": "copy-check"
+    },
+    {
+      "n": "copyleft"
+    },
+    {
+      "n": "database-check"
+    },
+    {
+      "n": "database-minus"
+    },
+    {
+      "n": "disc-album"
+    },
+    {
+      "n": "dna-off"
+    },
+    {
+      "n": "door-closed-locked"
+    },
+    {
+      "n": "droplet-off"
+    },
+    {
+      "n": "face-angry"
+    },
+    {
+      "n": "face-slightly-smiling-plus"
+    },
+    {
+      "n": "file-braces"
+    },
+    {
+      "n": "file-braces-corner"
+    },
+    {
+      "n": "file-chart-column"
+    },
+    {
+      "n": "file-chart-line"
+    },
+    {
+      "n": "file-chart-pie"
+    },
+    {
+      "n": "file-check"
+    },
+    {
+      "n": "file-check-corner"
+    },
+    {
+      "n": "file-code-corner"
+    },
+    {
+      "n": "file-cog"
+    },
+    {
+      "n": "file-database"
+    },
+    {
+      "n": "file-digit"
+    },
+    {
+      "n": "file-input"
+    },
+    {
+      "n": "file-key"
+    },
+    {
+      "n": "file-lock"
+    },
+    {
+      "n": "file-minus-corner"
+    },
+    {
+      "n": "file-output"
+    },
+    {
+      "n": "file-pen-line"
+    },
+    {
+      "n": "file-plus"
+    },
+    {
+      "n": "file-plus-corner"
+    },
+    {
+      "n": "file-search-corner"
+    },
+    {
+      "n": "file-type-corner"
+    },
+    {
+      "n": "file-x-corner"
+    },
+    {
+      "n": "fish-symbol"
+    },
+    {
+      "n": "flask-conical-off"
+    },
+    {
+      "n": "flower-2"
+    },
+    {
+      "n": "folder-clock"
+    },
+    {
+      "n": "folder-git-2"
+    },
+    {
+      "n": "folder-key"
+    },
+    {
+      "n": "folder-lock"
+    },
+    {
+      "n": "folder-minus"
+    },
+    {
+      "n": "folder-pen"
+    },
+    {
+      "n": "folder-plus"
+    },
+    {
+      "n": "folder-plus-corner"
+    },
+    {
+      "n": "folder-search-2"
+    },
+    {
+      "n": "folder-x"
+    },
+    {
+      "n": "funnel-plus"
+    },
+    {
+      "n": "funnel-x"
+    },
+    {
+      "n": "gamepad-2"
+    },
+    {
+      "n": "georgian-lari"
+    },
+    {
+      "n": "germ-off"
+    },
+    {
+      "n": "git-branch-minus"
+    },
+    {
+      "n": "git-branch-plus"
+    },
+    {
+      "n": "git-compare-arrows"
+    },
+    {
+      "n": "git-pull-request-arrow"
+    },
+    {
+      "n": "git-pull-request-create"
+    },
+    {
+      "n": "git-pull-request-create-arrow"
+    },
+    {
+      "n": "globe-plus"
+    },
+    {
+      "n": "grip-horizontal"
+    },
+    {
+      "n": "grip-vertical"
+    },
+    {
+      "n": "guitar-electric"
+    },
+    {
+      "n": "hand-metal"
+    },
+    {
+      "n": "hard-drive-download"
+    },
+    {
+      "n": "image-minus"
+    },
+    {
+      "n": "image-off"
+    },
+    {
+      "n": "image-plus"
+    },
+    {
+      "n": "japanese-yen"
+    },
+    {
+      "n": "kazakh-tenge"
+    },
+    {
+      "n": "key-round"
+    },
+    {
+      "n": "lamp-ceiling"
+    },
+    {
+      "n": "laptop-minimal"
+    },
+    {
+      "n": "laptop-minimal-check"
+    },
+    {
+      "n": "library-big"
+    },
+    {
+      "n": "ligature"
+    },
+    {
+      "n": "lightbulb-off"
+    },
+    {
+      "n": "link-horizontal"
+    },
+    {
+      "n": "link-horizontal-broken"
+    },
+    {
+      "n": "link-horizontal-off"
+    },
+    {
+      "n": "link-interlocked"
+    },
+    {
+      "n": "locate-fixed"
+    },
+    {
+      "n": "locate-off"
+    },
+    {
+      "n": "lock-keyhole"
+    },
+    {
+      "n": "lock-keyhole-open"
+    },
+    {
+      "n": "mail-exclamation-point"
+    },
+    {
+      "n": "mail-minus"
+    },
+    {
+      "n": "mail-search"
+    },
+    {
+      "n": "mail-x"
+    },
+    {
+      "n": "map-pin-check-inside"
+    },
+    {
+      "n": "map-pin-minus"
+    },
+    {
+      "n": "map-pin-minus-inside"
+    },
+    {
+      "n": "map-pin-pen"
+    },
+    {
+      "n": "map-pin-plus"
+    },
+    {
+      "n": "map-pin-plus-inside"
+    },
+    {
+      "n": "map-pin-x"
+    },
+    {
+      "n": "map-pin-x-inside"
+    },
+    {
+      "n": "map-plus"
+    },
+    {
+      "n": "margin-bottom"
+    },
+    {
+      "n": "margin-horizontal"
+    },
+    {
+      "n": "margin-right"
+    },
+    {
+      "n": "margin-top"
+    },
+    {
+      "n": "margin-vertical"
+    },
+    {
+      "n": "message-circle-check"
+    },
+    {
+      "n": "message-circle-code"
+    },
+    {
+      "n": "message-circle-plus"
+    },
+    {
+      "n": "message-circle-question-mark"
+    },
+    {
+      "n": "message-square-check"
+    },
+    {
+      "n": "message-square-code"
+    },
+    {
+      "n": "message-square-dot"
+    },
+    {
+      "n": "message-square-lock"
+    },
+    {
+      "n": "message-square-text"
+    },
+    {
+      "n": "monitor-pc"
+    },
+    {
+      "n": "mop-sparkles"
+    },
+    {
+      "n": "mouse-left"
+    },
+    {
+      "n": "mouse-off"
+    },
+    {
+      "n": "mouse-pointer-2"
+    },
+    {
+      "n": "mouse-pointer-click"
+    },
+    {
+      "n": "mouse-right"
+    },
+    {
+      "n": "move-diagonal-2"
+    },
+    {
+      "n": "move-down-left"
+    },
+    {
+      "n": "move-down-right"
+    },
+    {
+      "n": "move-up-left"
+    },
+    {
+      "n": "move-up-right"
+    },
+    {
+      "n": "navigation-vertical"
+    },
+    {
+      "n": "navigation-vertical-off"
+    },
+    {
+      "n": "nigerian-naira"
+    },
+    {
+      "n": "octagon-exclamation-point"
+    },
+    {
+      "n": "package-minus"
+    },
+    {
+      "n": "package-pen"
+    },
+    {
+      "n": "package-search"
+    },
+    {
+      "n": "package-x"
+    },
+    {
+      "n": "paintbrush-vertical"
+    },
+    {
+      "n": "pen-line"
+    },
+    {
+      "n": "phone-incoming"
+    },
+    {
+      "n": "phone-outgoing"
+    },
+    {
+      "n": "picture-in-picture-2"
+    },
+    {
+      "n": "pilcrow-left"
+    },
+    {
+      "n": "pilcrow-right"
+    },
+    {
+      "n": "plane-off"
+    },
+    {
+      "n": "play-off"
+    },
+    {
+      "n": "plug-2"
+    },
+    {
+      "n": "pointer-off"
+    },
+    {
+      "n": "pound-sterling"
+    },
+    {
+      "n": "printer-check"
+    },
+    {
+      "n": "printer-x"
+    },
+    {
+      "n": "radio-off"
+    },
+    {
+      "n": "receipt-cent"
+    },
+    {
+      "n": "receipt-euro"
+    },
+    {
+      "n": "receipt-indian-rupee"
+    },
+    {
+      "n": "receipt-japanese-yen"
+    },
+    {
+      "n": "receipt-swiss-franc"
+    },
+    {
+      "n": "redo-2"
+    },
+    {
+      "n": "replace-all"
+    },
+    {
+      "n": "rows-2-plus-bottom"
+    },
+    {
+      "n": "rows-2-plus-top"
+    },
+    {
+      "n": "ruler-dimension-line"
+    },
+    {
+      "n": "russian-ruble"
+    },
+    {
+      "n": "saudi-riyal"
+    },
+    {
+      "n": "save-off"
+    },
+    {
+      "n": "scroll-text"
+    },
+    {
+      "n": "search-sparkles"
+    },
+    {
+      "n": "send-horizontal"
+    },
+    {
+      "n": "server-off"
+    },
+    {
+      "n": "share-2"
+    },
+    {
+      "n": "shield-cog"
+    },
+    {
+      "n": "shield-cog-corner"
+    },
+    {
+      "n": "shield-keyhole"
+    },
+    {
+      "n": "shield-user"
+    },
+    {
+      "n": "signal-high"
+    },
+    {
+      "n": "signal-low"
+    },
+    {
+      "n": "signal-medium"
+    },
+    {
+      "n": "signpost-big"
+    },
+    {
+      "n": "spell-check-2"
+    },
+    {
+      "n": "square-arrow-down-left-exit"
+    },
+    {
+      "n": "square-arrow-down-right-enter"
+    },
+    {
+      "n": "square-arrow-down-right-exit"
+    },
+    {
+      "n": "square-arrow-up-left-exit"
+    },
+    {
+      "n": "square-check"
+    },
+    {
+      "n": "square-check-big"
+    },
+    {
+      "n": "square-dashed-bottom-code"
+    },
+    {
+      "n": "square-dashed-search"
+    },
+    {
+      "n": "square-dashed-x-corner"
+    },
+    {
+      "n": "square-letter-p-off"
+    },
+    {
+      "n": "square-padding-bottom"
+    },
+    {
+      "n": "square-padding-horizontal"
+    },
+    {
+      "n": "square-padding-right"
+    },
+    {
+      "n": "square-padding-top"
+    },
+    {
+      "n": "square-padding-vertical"
+    },
+    {
+      "n": "square-plus-corner"
+    },
+    {
+      "n": "square-user"
+    },
+    {
+      "n": "square-user-round"
+    },
+    {
+      "n": "star-check"
+    },
+    {
+      "n": "sticky-note-check"
+    },
+    {
+      "n": "sticky-note-minus"
+    },
+    {
+      "n": "sticky-note-plus"
+    },
+    {
+      "n": "sticky-note-x"
+    },
+    {
+      "n": "swiss-franc"
+    },
+    {
+      "n": "table-2"
+    },
+    {
+      "n": "tag-plus"
+    },
+    {
+      "n": "tag-x"
+    },
+    {
+      "n": "tent-tree"
+    },
+    {
+      "n": "test-tube-diagonal"
+    },
+    {
+      "n": "timer-reset"
+    },
+    {
+      "n": "touchpad-off"
+    },
+    {
+      "n": "train-high-speed"
+    },
+    {
+      "n": "triangle-dashed"
+    },
+    {
+      "n": "triangle-exclamation-point"
+    },
+    {
+      "n": "tv-minimal"
+    },
+    {
+      "n": "user-check"
+    },
+    {
+      "n": "user-cog"
+    },
+    {
+      "n": "user-lock"
+    },
+    {
+      "n": "user-pen"
+    },
+    {
+      "n": "user-round"
+    },
+    {
+      "n": "user-round-check"
+    },
+    {
+      "n": "user-round-cog"
+    },
+    {
+      "n": "user-round-exclamation-point"
+    },
+    {
+      "n": "user-round-pen"
+    },
+    {
+      "n": "user-round-search"
+    },
+    {
+      "n": "users-round"
+    },
+    {
+      "n": "utensils-crossed"
+    },
+    {
+      "n": "volume-1"
+    },
+    {
+      "n": "volume-2"
+    },
+    {
+      "n": "volume-x"
+    },
+    {
+      "n": "wallet-minimal"
+    },
+    {
+      "n": "wand-sparkles"
+    },
+    {
+      "n": "webcam-off"
+    },
+    {
+      "n": "webhook-off"
+    },
+    {
+      "n": "wifi-high"
+    },
+    {
+      "n": "wifi-low"
+    },
+    {
+      "n": "wifi-pen"
+    },
+    {
+      "n": "wifi-zero"
+    },
+    {
+      "n": "zap-off"
+    }
+  ]
+}
